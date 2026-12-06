@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.10.2
+# Meine Lernwelt v1.10.3
+
+- Mengenvergleich: größere Symbole, höchstens drei pro Reihe, Gruppen nebeneinander und vertikal angeordnet.
+
+## v1.10.2
 
 - Zählspiel: Stufen 1–3 mit Mengen 4–10, 8–14 und 12–20; Mengenvergleich 3–12.
 
