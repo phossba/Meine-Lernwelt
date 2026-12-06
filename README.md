@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.2
+# Meine Lernwelt v1.11.3
+
+- Sternenfortschritt zum nächsten Diamanten als kompaktes 10 × 10 Raster mit goldgelben Sammelfeldern statt Balken. Gesamtbestände bleiben kumulativ.
+
+## v1.11.2
 
 - Zauberkarte: größere Stations-Emojis und Zielbeschriftungen. Fortschrittsbalken unter der Karte in demselben Goldton wie der Pfad. Unteren Home-Button entfernt; oberer Zurück-Button bleibt.
 

@@ -86,3 +86,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.2 larger world markers and matching gold progress */
 .magic-stop .magic-world-icon{font-size:54px}.magic-stop .magic-goal{font-size:36px}.journey-next .progress div{background:#ffd52f;box-shadow:inset 0 0 0 1px #b37a26}
+
+/* v1.11.3 one hundred compact star collection cells */
+.star-cells{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:2px;flex:1;min-width:0;max-width:230px}.star-cell{display:block;aspect-ratio:1;background:#edf0e8;border:1px solid #dfe5dc;border-radius:2px}.star-cell.filled{background:#ffd52f;border-color:#e8bc36}.reward-star-progress{justify-content:center}.reward-star-progress>.reward-goal-arrow{font-size:19px;color:#87998a}.reward-star-progress>.reward-goal-icon{font-size:clamp(22px,6.5vw,32px)}
