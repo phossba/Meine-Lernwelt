@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.9.0
+# Meine Lernwelt v1.9.1
+
+- Dezente Belohnungsanzeige auf der Startseite.
+- Belohnungsansicht mit sechs illustrierten Gartenstufen, Freischaltzielen und Fortschritt zur nächsten Welt.
+
+## v1.9.0
 
 - Belohnungsanzeige auf der Startseite öffnet den Garten; kein separater Gartenbutton.
 - Garten sammelt ausschließlich Sterne, Diamanten und Einhörner; Landschaftsstufen bleiben erhalten.
