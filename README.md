@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.10.4
+# Meine Lernwelt v1.10.5
+
+- Belohnungsseite: kumulative Bestände oben, visuelle Belohnungsformeln, Sternenbalken mit Start- und Zielsymbol und zehn Diamanten-Sammelfelder; darunter Garten und Zauberweg. Keine zusätzliche Belohnungsanimation.
+
+## v1.10.4
 
 - Sterne, Diamanten und Einhörner werden kumulativ angezeigt; kein Umtauschabzug. Fortschrittsbalken zeigen weiterhin den Weg zur jeweils nächsten Belohnung.
 
