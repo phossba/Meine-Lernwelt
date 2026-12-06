@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.6.0
+# Meine Lernwelt v1.7.0
+
+- 100 Sterne werden automatisch zu einem Diamanten, 10 Diamanten zu einem Einhorn. Bestehende Sterne und Gartenfortschritt bleiben als Gesamtwert erhalten.
+- Ballons beschleunigen mit jedem richtigen Treffer linear bis zur doppelten Startgeschwindigkeit beim zehnten Treffer, in jeder Stufe.
+
+## v1.6.0
 
 - Rote Ballons in Stufe 1, ca. 25 % schneller in allen Stufen.
 - Rechnen in fünf Stufen im Zahlenraum 1–10.
