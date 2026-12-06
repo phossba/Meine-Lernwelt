@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.7.0
+# Meine Lernwelt v1.8.0
+
+- Sechs Gartenlandschaften ab 0, 100, 500, 1000, 5000 und 10000 Sternen.
+- Pflanzen und Einhörner nach Typ gruppiert; bestehender Fortschritt bleibt erhalten.
+
+## v1.7.0
 
 - 100 Sterne werden automatisch zu einem Diamanten, 10 Diamanten zu einem Einhorn. Bestehende Sterne und Gartenfortschritt bleiben als Gesamtwert erhalten.
 - Ballons beschleunigen mit jedem richtigen Treffer linear bis zur doppelten Startgeschwindigkeit beim zehnten Treffer, in jeder Stufe.
