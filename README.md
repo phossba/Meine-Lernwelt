@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.0
+# Meine Lernwelt v1.11.1
+
+- Zauberkarte: kontrastreicher, breiter Goldpfad mit dunkler Kontur; alle sechs Stationen zeigen ihre Welten-Emojis statt Nummern oder Häkchen. Erreichte Stationen bleiben farblich erkennbar.
+
+## v1.11.0
 
 - Illustrierte Zauberkarte mit sechs Stationen und dynamischem Fortschrittsmarker. Grafikdatei `zauberkarte.webp` im Stammverzeichnis ergänzen; bis dahin bleibt die bisherige Ansicht als Fallback sichtbar. Bild wird beim ersten erfolgreichen Laden offline gespeichert.
 
