@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.9.2
+# Meine Lernwelt v1.9.3
+
+- Belohnungsübersichten auf allen Seiten neutral weißgrau.
+- Fortschritt zu Diamanten, Einhörnern und nächster Welt ohne sichtbare Zahlen; Bestände und Freischaltziele bleiben sichtbar.
+
+## v1.9.2
 
 - Suchdetektiv: In Stufen 3 und 5 entfällt die visuelle Erklärungszeile; die Vorlesefunktion bleibt erhalten.
 
