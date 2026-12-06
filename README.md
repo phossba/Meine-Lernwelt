@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.10.3
+# Meine Lernwelt v1.10.4
+
+- Sterne, Diamanten und Einhörner werden kumulativ angezeigt; kein Umtauschabzug. Fortschrittsbalken zeigen weiterhin den Weg zur jeweils nächsten Belohnung.
+
+## v1.10.3
 
 - Mengenvergleich: größere Symbole, höchstens drei pro Reihe, Gruppen nebeneinander und vertikal angeordnet.
 
