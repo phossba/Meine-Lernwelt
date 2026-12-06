@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='meine-lernwelt-v1.10.5';
+const CACHE='meine-lernwelt-v1.11.0';
 const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
@@ -15,6 +15,7 @@ self.addEventListener('fetch',event=>{
  event.respondWith((async()=>{
  const cache=await caches.open(CACHE);
  if(event.request.mode==='navigate')return (await cache.match(absolute('./index.html')))||fetch(event.request);
+ if(url.pathname===new URL('./zauberkarte.webp',self.registration.scope).pathname){const cached=await cache.match(absolute('./zauberkarte.webp'));if(cached)return cached;const res=await fetch(new Request(event.request,{cache:'reload'}));if(res.ok&&res.headers.get('content-type')?.startsWith('image/'))await cache.put(absolute('./zauberkarte.webp'),res.clone());return res;}
  const known=ASSETS.find(path=>absolute(path)===url.origin+url.pathname);
  if(known)return (await cache.match(absolute(known)))||fetch(event.request);
  return fetch(event.request);

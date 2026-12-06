@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.10.5
+# Meine Lernwelt v1.11.0
+
+- Illustrierte Zauberkarte mit sechs Stationen und dynamischem Fortschrittsmarker. Grafikdatei `zauberkarte.webp` im Stammverzeichnis ergänzen; bis dahin bleibt die bisherige Ansicht als Fallback sichtbar. Bild wird beim ersten erfolgreichen Laden offline gespeichert.
+
+## v1.10.5
 
 - Belohnungsseite: kumulative Bestände oben, visuelle Belohnungsformeln, Sternenbalken mit Start- und Zielsymbol und zehn Diamanten-Sammelfelder; darunter Garten und Zauberweg. Keine zusätzliche Belohnungsanimation.
 
