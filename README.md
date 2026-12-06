@@ -1,3 +1,5 @@
-# Meine Lernwelt v1.5.2
+# Meine Lernwelt v1.6.0
 
-Stufenauswahl wieder spielerischer gestaltet: Zahl plus Punkteskala pro Schwierigkeitsstufe.
+- Rote Ballons in Stufe 1, ca. 25 % schneller in allen Stufen.
+- Rechnen in fünf Stufen im Zahlenraum 1–10.
+- Suchdetektiv ersetzt Musterprofi.
