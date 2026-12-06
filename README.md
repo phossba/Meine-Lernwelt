@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.10.1
+# Meine Lernwelt v1.10.2
+
+- Zählspiel: Stufen 1–3 mit Mengen 4–10, 8–14 und 12–20; Mengenvergleich 3–12.
+
+## v1.10.1
 
 - Zählstufen 1–3: gruppierte Mengen von 5 bis 10, 14 und 20.
 - Mengenvergleich: exakt gleich große, gespiegelte SVG-Pfeile.
