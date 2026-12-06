@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.9.1
+# Meine Lernwelt v1.9.2
+
+- Suchdetektiv: In Stufen 3 und 5 entfällt die visuelle Erklärungszeile; die Vorlesefunktion bleibt erhalten.
+
+## v1.9.1
 
 - Dezente Belohnungsanzeige auf der Startseite.
 - Belohnungsansicht mit sechs illustrierten Gartenstufen, Freischaltzielen und Fortschritt zur nächsten Welt.
