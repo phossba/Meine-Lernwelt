@@ -1,4 +1,7 @@
 'use strict';
+const APP_VERSION='1.8.1';
+function showAppVersion(){let el=document.getElementById('app-version');if(!el){el=document.createElement('span');el.id='app-version';el.className='app-version';document.querySelector('header .homebrand').append(el)}el.textContent='v'+APP_VERSION;el.setAttribute('aria-label','Version '+APP_VERSION);const footer=document.querySelector('footer');if(footer){const old=footer.lastElementChild;if(old&&old.tagName==='SPAN')old.remove()}}
+
 const $=s=>document.querySelector(s), app=$('#app');
 const GAMES=[{id:'letters',icon:'Aa',name:'Buchstabendetektiv',sub:'Buchstaben und erste Wörter',colors:['#e4e9ff','#cbd4f2','#3f518b']},{id:'count',icon:'123',name:'Zählmeister',sub:'Zahlen und Mengen',colors:['#ffebcc','#f1d5a5','#79521e']},{id:'math',icon:'➕',name:'Rechenzwerge',sub:'Plus und Minus',colors:['#fce0e7','#edc4d2','#8a405b']},{id:'memory',icon:'🧩',name:'Memory',sub:'Paare finden',colors:['#dff0d8','#bfdcba','#356344']},{id:'search',icon:'🔎',name:'Suchdetektiv',sub:'Genau hinschauen',colors:['#eee2fa','#d9c6ed','#68428b']},{id:'balloon',icon:'🎈',name:'Luftballonjagd',sub:'Tippen und reagieren',colors:['#dceff8','#b9dbe9','#346779']}];
 const ICONS=['🌼','🦋','🦊','🐻','🐱','🐸','🐝','🐼','🦁','🐰','⭐','🌈'], STORAGE='meine-lernwelt-v1';
@@ -117,4 +120,9 @@ function renderParents(){app.innerHTML=`<section class="screen minimal-screen"><
 $('#home').onclick=()=>show('home');$('#sound').onclick=()=>{data.sound=!data.sound;save();updateSound();stopSpeech();if(data.sound)confirmationTone()};$('#parents').onclick=()=>show('gate');
 setInterval(()=>{if(view!=='game'||document.visibilityState!=='visible')return;const p=profile(),day=today();p.days[day]=(p.days[day]||0)+1;for(const k of Object.keys(p.days).sort().slice(0,-14))delete p.days[k];if(p.days[day]%5===0)save();if(overLimit()){save();limitScreen()}},1000);window.addEventListener('pagehide',save);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('#install').hidden=false});$('#install').onclick=async()=>{if(!installPrompt)return;const p=installPrompt;installPrompt=null;$('#install').hidden=true;try{await p.prompt()}catch(e){}};window.addEventListener('appinstalled',()=>{$('#install').hidden=true;installPrompt=null});
-if('serviceWorker'in navigator&&location.protocol!=='file:')window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));render();
+showAppVersion();render();
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
+ let controller=navigator.serviceWorker.controller, reloading=false;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(controller&&navigator.serviceWorker.controller!==controller&&!reloading){reloading=true;location.reload()}controller=navigator.serviceWorker.controller});
+ window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{}));
+}
