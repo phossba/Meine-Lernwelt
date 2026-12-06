@@ -56,3 +56,6 @@ footer span:first-child{visibility:hidden}
 
 /* Persistent running-version label */
 .homebrand>span:nth-child(2){min-width:0}.homebrand{position:relative;padding-bottom:15px}.homebrand .app-version{position:absolute;left:55px;bottom:0;font:600 10px/1.1 system-ui,sans-serif;letter-spacing:0;color:#637c6c;white-space:nowrap;visibility:visible}@media(max-width:600px){.homebrand .app-version{left:47px}}
+
+/* v1.9.0 clickable reward overview */
+.home-top{justify-content:center}.garden-wallet{cursor:pointer;min-height:44px;width:100%;justify-content:center;gap:12px;border:1px solid #efd98b;box-shadow:0 3px 0 #e7d59b}.garden-wallet:active{transform:translateY(2px);box-shadow:none}.garden-wallet:focus-visible{outline:3px solid #316d51;outline-offset:3px}.garden-chevron{margin-left:auto;font-size:23px;line-height:1}.garden-wallet .reward-unit{flex:1;justify-content:center}.reward-collection{margin-top:0}.reward-collection .collect-count{font-size:clamp(20px,5vw,28px)}
