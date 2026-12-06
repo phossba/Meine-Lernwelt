@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.8.1
+# Meine Lernwelt v1.9.0
+
+- Belohnungsanzeige auf der Startseite öffnet den Garten; kein separater Gartenbutton.
+- Garten sammelt ausschließlich Sterne, Diamanten und Einhörner; Landschaftsstufen bleiben erhalten.
+
+## v1.8.1
 
 - Versionsanzeige aus dem laufenden JavaScript im Kopfbereich.
 - Versionsgebundener Offline-Cache und automatische Aktualisierung bei neuem Service Worker.
