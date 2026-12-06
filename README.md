@@ -1,4 +1,10 @@
-# Meine Lernwelt v1.9.3
+# Meine Lernwelt v1.10.0
+
+- Zählspiel: Mengen bis 3, 5 und 10, Mengenvergleich bis 10, Ergänzen im Zehnerfeld.
+- Rechenspiel: Bilder ohne Zahlen in Stufe 1, danach Zahlen mit Bildern, Plus und Minus, Kopfrechnen und fehlende Zahlen.
+- Mengen in gleichmäßigen Reihen mit höchstens fünf Symbolen.
+
+## v1.9.3
 
 - Belohnungsübersichten auf allen Seiten neutral weißgrau.
 - Fortschritt zu Diamanten, Einhörnern und nächster Welt ohne sichtbare Zahlen; Bestände und Freischaltziele bleiben sichtbar.
