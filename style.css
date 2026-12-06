@@ -83,3 +83,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.1 legible gold trail and illustrated world markers */
 .magic-path{stroke:#fffdf1;stroke-width:11;stroke-dasharray:13 17;stroke-linecap:round;opacity:.95;filter:drop-shadow(0 1px 2px #644722)}.magic-path-outline{stroke:#855018;stroke-width:27;stroke-linecap:round;stroke-linejoin:round;opacity:.92}.magic-path-done{stroke:#ffd52f;stroke-width:18;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 3px #fff3a0)}.magic-stop circle{stroke-width:4}.magic-stop.unlocked circle{fill:#fff6ce;stroke:#368357}.magic-stop.locked circle{fill:#e9e9e5;stroke:#697679}.magic-stop .magic-world-icon{font:40px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;dominant-baseline:central;text-anchor:middle}.magic-stop.locked .magic-world-icon{opacity:.85}
+
+/* v1.11.2 larger world markers and matching gold progress */
+.magic-stop .magic-world-icon{font-size:54px}.magic-stop .magic-goal{font-size:36px}.journey-next .progress div{background:#ffd52f;box-shadow:inset 0 0 0 1px #b37a26}

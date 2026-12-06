@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.1
+# Meine Lernwelt v1.11.2
+
+- Zauberkarte: größere Stations-Emojis und Zielbeschriftungen. Fortschrittsbalken unter der Karte in demselben Goldton wie der Pfad. Unteren Home-Button entfernt; oberer Zurück-Button bleibt.
+
+## v1.11.1
 
 - Zauberkarte: kontrastreicher, breiter Goldpfad mit dunkler Kontur; alle sechs Stationen zeigen ihre Welten-Emojis statt Nummern oder Häkchen. Erreichte Stationen bleiben farblich erkennbar.
 
