@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.8.0
+# Meine Lernwelt v1.8.1
+
+- Versionsanzeige aus dem laufenden JavaScript im Kopfbereich.
+- Versionsgebundener Offline-Cache und automatische Aktualisierung bei neuem Service Worker.
+
+## v1.8.0
 
 - Sechs Gartenlandschaften ab 0, 100, 500, 1000, 5000 und 10000 Sternen.
 - Pflanzen und Einhörner nach Typ gruppiert; bestehender Fortschritt bleibt erhalten.
