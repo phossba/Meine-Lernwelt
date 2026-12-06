@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.3
+# Meine Lernwelt v1.11.4
+
+- Startseite: schlichte Spielkacheln ohne dekorative Hintergrundkreise, mit plastischer Kante und spürbarem visuellem Druckeffekt. Spielfarben und Symbole unverändert.
+
+## v1.11.3
 
 - Sternenfortschritt zum nächsten Diamanten als kompaktes 10 × 10 Raster mit goldgelben Sammelfeldern statt Balken. Gesamtbestände bleiben kumulativ.
 
