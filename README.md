@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.14
+# Meine Lernwelt v1.20.15
+
+- Geräuschesafari: In Level 3–5 wiederholt sich kein Zielgeräusch unmittelbar in der nächsten Aufgabe. Drei der sechs Auswahlbilder bleiben wie bisher erhalten, drei werden ausgetauscht. In Level 5 wird bei der Auswahl sichergestellt, dass mindestens vier bisher nicht als Ziel gehörte Geräusche verfügbar sind. Level 1 und 2 unverändert.
+
+## v1.20.14
 
 - Geräuschesafari: In Level 2–5 werden bei jeder neuen Aufgabe genau drei der sechs Antwortbilder durch andere Motive ersetzt. Die übrigen drei bleiben, die Positionen werden gemischt. Level 1 unverändert; in Level 1 und 2 weiterhin zehn verschiedene Zielgeräusche pro Runde.
 
