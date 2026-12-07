@@ -1,4 +1,10 @@
-# Meine Lernwelt v1.12.0
+# Meine Lernwelt v1.20.0
+
+- Zwei neue Spiele mit jeweils fünf Levels: Roboterweg (direkte Steuerung, dann Pfeilprogramme mit Hindernissen; fünf Schätze pro Runde) und Geräuschesafari (ein bis drei Geräusche in Reihenfolge erkennen; zehn Aufgaben pro Runde). Geräusche sind lokal erzeugte, stilisierte Web-Audio-Signale ohne externe Dateien. Wiederholung manuell auch bei stummen automatischen Ansagen möglich.
+- Beide Spiele nutzen bestehende Sterne, Medaillen, Zeitlimit und Elternstatistik. Roboter: Level 1 bewertet einzelne Schritte in Richtung Schatz, Level 2–5 ganze ausgeführte Pläne; Safari bewertet einzelne Bildantworten. Keine zusätzliche Zeitbegrenzung.
+- Startseite mit acht Kacheln, auf kleinen Displays kompakter.
+
+## v1.12.0
 
 - Rechenspiel: gezielte Verdopplungsaufgaben bei 50 % statt 35 % der Additionsauswahl. Sonstige Regeln unverändert.
 
