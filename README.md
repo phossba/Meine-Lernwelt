@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.14
+# Meine Lernwelt v1.11.15
+
+- Elternansicht: je Profil zwei Tabellen für gestartete/abgeschlossene Runden und tatsächlich verdiente Sterne je Spiel und Level, einschließlich Summen. Sterne aus abgebrochenen Runden werden erfasst; historische Werte bleiben erhalten, sind aber nicht nach Level rekonstruierbar.
+
+## v1.11.14
 
 - Ballonspiel: falsche Ballons setzen nur den Rundenfortschritt um einen Schritt zurück (Minimum null). Alle verdienten Sterne bleiben erhalten; Fortschrittsanzeige aktualisiert sich sofort.
 - Rundenabschluss aller Spiele: dauerhaft animiertes Feuerwerk und Konfetti statt Pokal, mit statischer Alternative bei reduzierter Bewegung.
