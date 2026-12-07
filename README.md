@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.9
+# Meine Lernwelt v1.20.10
+
+- Roboterweg: Innerhalb einer Runde bleibt der Roboter nach jedem erreichten Schatz auf seiner Position. Die nächste Aufgabe beginnt auf genau diesem Feld, mit neuem Schatz und gegebenenfalls neu verteilten Hindernissen. Weglängen und Lösbarkeit bleiben gewährleistet. Neue Runden beginnen zufällig.
+
+## v1.20.9
 
 - Roboterweg: Level 1 unverändert; neues Level 2 direkte Steuerung auf 5 × 5 ohne Hindernisse (2–6 Schritte). Bisherige Levels 2–4 werden zu Levels 3–5. Bisheriges Level 5 entfällt. Gespeicherte Statistiken und Medaillen bleiben unverändert unter ihren bisherigen Levelnummern.
 
