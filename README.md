@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.19
+# Meine Lernwelt v1.12.0
+
+- Rechenspiel: gezielte Verdopplungsaufgaben bei 50 % statt 35 % der Additionsauswahl. Sonstige Regeln unverändert.
+
+## v1.11.19
 
 - Rechenspiel: gezielte Verdopplungsaufgaben bei 35 % der Additionsauswahl zusätzlich zu zufälligen Aufgaben. Stufe 1 bis 2 + 2, Stufen 2–5 bis 6 + 6 (nur Verdopplungen erweitern den bisherigen Ergebnisraum bis 12). Stufe 5 weiterhin mit Lücke beim zweiten Operanden; Subtraktion unverändert.
 
