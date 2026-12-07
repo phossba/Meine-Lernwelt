@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.10
+# Meine Lernwelt v1.11.11
+
+- Spielüberschriften in Stufenauswahl und Spiel: Aa Bb, + − und 🐻 ❓; Startseitenmotive unverändert.
+
+## v1.11.10
 
 - Startseite: Buchstaben Aa Bb; zwei offene Memory-Karten diagonal angeordnet und leicht gedreht.
 
