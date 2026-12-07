@@ -1,9 +1,9 @@
 # Geräuschesafari – Tonquellen
 
-Alle ausgewählten Einzelaufnahmen sind in den jeweiligen Quellprojekten als CC0 dokumentiert (https://creativecommons.org/publicdomain/zero/1.0/). Die Glocke wurde von IMA ADPCM in PCM WAV konvertiert. Die App kürzt längere Aufnahmen bei der Wiedergabe und passt den Spitzenpegel an. ESC-50: nur individuell als CC0 ausgewiesene Clips, nicht der gesamte Datensatz.
+Alle Einzelaufnahmen außer frog.wav sind in den jeweiligen Quellprojekten als CC0 dokumentiert (https://creativecommons.org/publicdomain/zero/1.0/). frog.wav steht unter CC BY 4.0. Die Glocke wurde von IMA ADPCM in PCM WAV konvertiert. Die App kürzt längere Aufnahmen bei der Wiedergabe und passt den Spitzenpegel an. ESC-50: nur individuell als CC0 oder CC BY ausgewiesene Clips, nicht der gesamte Datensatz.
 
 - dog.wav: A dog barking (close recording) – felix.blume, https://freesound.org/people/felix.blume/sounds/199261/ – CC0.
-- frog.wav: Frog Croaking (UK Common Frog) – shaunhillyard, https://freesound.org/people/shaunhillyard/sounds/532235/ – CC0.
+- frog.wav: tree frog.wav – reinsamba, https://freesound.org/people/reinsamba/sounds/15689/ – CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Ausschnitt aus ESC-50: https://github.com/karolpiczak/ESC-50/blob/master/audio/1-15689-A-4.wav ; bei Wiedergabe gekürzt und im Pegel angepasst.
 - cat.wav: Cat meow – Sadiquecat, https://freesound.org/people/Sadiquecat/sounds/689324/ – CC0.
 - cow.wav: Cow moos – JosephSardin, https://freesound.org/people/JosephSardin/sounds/177253/ – CC0.
 - bell.wav: Hand Bell.wav – WebbFilmsUK, https://freesound.org/people/WebbFilmsUK/sounds/200318/ – CC0.

@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.3
+# Meine Lernwelt v1.20.4
+
+- Geräuschesafari: neue Aufnahme eines einzelnen Laubfroschs (reinsamba, CC BY 4.0, siehe [Tonquellen](sounds/CREDITS.md)). Level 1 und 2: zehn unterschiedliche Zielgeräusche pro Runde aus allen zwölf Motiven. Level 3–5: keine Überschneidung der angezeigten Motive mit der unmittelbar vorherigen Aufgabe; unterschiedliche Zielgeräusche auch innerhalb jeder Folge.
+
+## v1.20.3
 
 - Geräuschesafari: alle zwölf synthetischen Klänge durch echte CC0-Tonaufnahmen ersetzt; lokal gespeichert und offline verfügbar. Beim Abspielen kurze Ausschnitte mit angepasstem Pegel, sanften Übergängen und Pausen. Zug- und Sirenen-Emoji an die Aufnahme angepasst. Quellen in sounds/CREDITS.md.
 
