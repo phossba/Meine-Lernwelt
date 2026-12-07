@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.11.13
+# Meine Lernwelt v1.11.14
+
+- Ballonspiel: falsche Ballons setzen nur den Rundenfortschritt um einen Schritt zurück (Minimum null). Alle verdienten Sterne bleiben erhalten; Fortschrittsanzeige aktualisiert sich sofort.
+- Rundenabschluss aller Spiele: dauerhaft animiertes Feuerwerk und Konfetti statt Pokal, mit statischer Alternative bei reduzierter Bewegung.
+
+## v1.11.13
 
 - Rundenabschluss: Krone statt Pflänzchen als Button zur Belohnungsseite.
 
