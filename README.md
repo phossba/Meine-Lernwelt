@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.13
+# Meine Lernwelt v1.20.14
+
+- Geräuschesafari: In Level 2–5 werden bei jeder neuen Aufgabe genau drei der sechs Antwortbilder durch andere Motive ersetzt. Die übrigen drei bleiben, die Positionen werden gemischt. Level 1 unverändert; in Level 1 und 2 weiterhin zehn verschiedene Zielgeräusche pro Runde.
+
+## v1.20.13
 
 - Geräuschesafari: Regen durch Affe (🐒) mit Affenlaut ersetzt. Zwölf Motive, Schwierigkeitsstufen und Offline-Wiedergabe bleiben erhalten. Quelle in sounds/CREDITS.md.
 
