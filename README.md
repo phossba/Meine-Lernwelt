@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.17
+# Meine Lernwelt v1.11.18
+
+- Elternansicht: Erklärungstext unter den Statistiktabellen entfernt. Statistiken und gespeicherte Daten unverändert.
+
+## v1.11.17
 
 - Elternansicht: mehr rechter Innenabstand nach der Summenspalte in allen drei Statistiktabellen.
 
