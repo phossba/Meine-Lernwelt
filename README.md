@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.8
+# Meine Lernwelt v1.11.9
+
+- Startseite: Aa Bc, Plus und Minus sowie ein Mini-Memory mit sechs Karten (vier verdeckt, zwei offen). Andere Spielsymbole und Spielfunktionen unverändert.
+
+## v1.11.8
 
 - Stufenauswahl ohne linke Levelzahl, mit größeren Schwierigkeitspunkten. Sternwert und Medaillen bleiben erhalten.
 - Rechenspiel Stufe 5: Lücke ausschließlich beim zweiten Operanden; Zahlenraum und Subtraktionsgrenze unverändert.
