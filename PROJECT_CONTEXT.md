@@ -1,0 +1,69 @@
+# Meine Lernwelt – Projektkontext
+
+Stand der erstmaligen Dokumentation: 2026-12-07, App-Version 1.20.17.
+Diese Datei beschreibt die dauerhaften Ziele, Entscheidungen und Arbeitsregeln. Der aktuelle Code ist die maßgebliche Quelle für Implementierungsdetails; README.md enthält die Versionshistorie. Bei Widersprüchen aktuelle Implementierung und jüngste Änderungswünsche prüfen, nicht stillschweigend alte Regeln wiederherstellen.
+
+## Ziel und pädagogische Leitlinien
+- Deutschsprachige Lernspiel-PWA für Kindergarten- und Vorschulkinder, ungefähr 3–6 Jahre. Ausgangspunkt: spielerisches Lernen von Buchstaben, ersten Wörtern, Mengen, Rechnen, Aufmerksamkeit, Gedächtnis und logischem Denken.
+- Kinder sollen möglichst selbstständig spielen können, auch ohne lesen zu können. Wenig Text, eindeutige Symbole, große Touchflächen, gesprochene Anweisungen auf Wunsch.
+- Kurze, überschaubare Runden; Lernen und Erfolgserlebnis vor Nutzungsdauer. Keine Werbung, Kaufanreize, täglichen Pflichtserien oder künstlichen Verlustdruck hinzufügen. Neue Belohnungsmechaniken hinsichtlich übermäßiger Bindung kritisch prüfen.
+- Schwierigkeitsstufen 1–5 je Spiel frei wählbar, nicht dauerhaft im Profil festgelegt.
+- Fehler freundlich und unmittelbar rückmelden; bereits verdiente Sterne nicht wegnehmen.
+
+## Technik und Dateien
+- Repository: https://github.com/phossba/Meine-Lernwelt (main); statische Bereitstellung über GitHub Pages.
+- Vanilla HTML/CSS/JavaScript, kein Build-System erforderlich. Installierbare PWA; Android/Chrome und Nutzung vom Homescreen besonders wichtig.
+- index.html: Einstieg; app.js: Spiele, Navigation, Daten, Audio und Elternbereich; style.css: Gestaltung; manifest.webmanifest und icons/: Installation; sw.js: Offline-Cache und Updates; sounds/: lokale Tonaufnahmen samt CREDITS.md; zauberkarte.webp: illustrierter Zauberweg.
+- localStorage-Schlüssel `meine-lernwelt-v1`; Profile, Fortschritte, Einstellungen, Tagesnutzung und Statistiken lokal. Keine bestehenden Daten bei Updates löschen oder inkompatibel ändern. Keine personenbezogenen Daten in das öffentliche Repository aufnehmen.
+- Sprachsynthese über verfügbare deutsche Gerätestimmen (hochwertige/natürliche Stimmen bevorzugen, Eltern können Stimme wählen). Je nach Stimme kann Internet erforderlich sein; lokale Safari-Aufnahmen funktionieren offline.
+- APP_VERSION in app.js und CACHE in sw.js müssen bei funktionalen Releases zusammenpassen. Weitere Versionsreferenzen in index.html und anderen Dateien prüfen; README.md um Änderungsnotiz ergänzen. Neue Offline-Ressourcen in ASSETS aufnehmen. Zauberkarte wird separat bei erfolgreichem Laden gecacht.
+- Versionsnummer muss die tatsächlich laufende Version anzeigen, auch nach Aktualisierung der installierten PWA.
+
+## UX und Audio
+- Startseite mit acht farblich unterscheidbaren, schlichten plastischen Spielkacheln; kein überladener Hintergrund. Symbole und Layout bei Änderungen konsistent halten.
+- Levelauswahl mit fünf Punkten (gefüllt entsprechend der Schwierigkeit), Sternwert und Medaille für abgeschlossene Stufen.
+- Zurück aus dem Spiel führt zur Levelauswahl, von dort zur Startseite. Vorleseknopf im Spiel bleibt gut erreichbar.
+- Tonschalter betrifft automatische Sprachansagen, nicht richtig/falsch-Feedback und nicht die manuelle Vorlesefunktion. Beim Einschalten nur kurzer Bestätigungston. Geräuschesafari spielt Zielgeräusche unabhängig von der Spracheinstellung automatisch ab.
+- Kurze freundliche positive und negative Feedbacktöne; Rundenabschluss mit Feuerwerk/Konfetti, Rücksicht auf reduzierte Bewegung. Bestehende Animationen nicht unnötig intensivieren.
+- Symbole für Links/Rechts und Steuerpfeile als optisch gleich große SVGs. Mobile Layouts möglichst kompakt und ohne unnötiges Scrollen.
+
+## Spiele und aktuelle Regeln
+Alle Spiele haben fünf Level. Normalerweise zehn Aufgaben pro Runde; Memory zählt Paare, Roboterweg fünf Schätze. Bei Änderungen die bestehenden Regeln anderer Spiele erhalten.
+
+| Spiel (ID) | L1 | L2 | L3 | L4 | L5 |
+|---|---|---|---|---|---|
+| Buchstabendetektiv (letters) | Groß- zu Kleinbuchstaben | Groß/Klein gemischt | Anfangsbuchstaben zu Bildern | Wörter bauen und lesen, nur Großbuchstaben | Wörter bauen und lesen, Groß-/Kleinschreibung |
+| Zählmeister (count) | gruppiert 4–10 | gruppiert 8–14 | gruppiert 12–20 | Mengen 3–12 vergleichen | bis 10 ergänzen |
+| Rechenzwerge (math) | Plus mit Bildern ohne Zahlen | Plus mit Bildern | Plus/Minus mit Bildern | Plus/Minus ohne Bilder | fehlender zweiter Operand |
+| Memory (memory) | 4 Bildkarten | 6 Bildkarten | 8 Bildkarten | 12 Bildkarten | 16 Karten: Groß-/Kleinbuchstabenpaare |
+| Suchdetektiv (search) | gleiches Bild | ähnliche Bilder | anderes Bild | Bildpaare in Reihenfolge | abweichendes Zeichen |
+| Luftballonjagd (balloon) | alle roten Ballons | Farbe | Buchstabe | Zahl | Farbe und Buchstabe |
+| Roboterweg (robot) | 3×3 direkt | 5×5 direkt | 3×3 Pfeilplan | 4×4 mit Hindernissen | 5×5 mit Hindernissen |
+| Geräuschesafari (safari) | 1 Ton / 3 Bilder | 1 / 6 | 2 / 6 | 3 / 6 | 4 / 6 |
+
+### Besondere Spielregeln
+- Buchstaben L4/L5: je fünf Aufgaben pro Runde in den Modi Wörterbauen und Lesen, gemischt. Groß-/Kleinschreibung entsprechend Level erhalten.
+- Zählen: übersichtliche gleichmäßige Gruppen, Vergleichssymbole groß und vertikal gruppiert; L5 Zehnerfeld plus passende Ergänzungsrechnung.
+- Rechnen: regulärer Ergebnisraum L1 bis 5, sonst bis 10; gezielte Verdopplungen bei 50 % der Additionsauswahl (L1 bis 2+2, sonst bis 6+6). Subtraktion nur 1–3 abziehen. L5 Lücke ausschließlich im zweiten Operanden.
+- Suchdetektiv: keine unnötigen erklärenden Symbolzeilen in L3/L5; Vorlesen weiterhin möglich. Ersetzt den früheren Musterprofi.
+- Ballons: Geschwindigkeit innerhalb jeder Runde linear bis etwa doppelt so schnell beim zehnten Treffer. Falscher Ballon reduziert nur Rundenfortschritt um einen Schritt (Minimum 0), niemals bereits verdiente Sterne.
+- Roboter: L1/L2 direkte Steuerung, L3–5 Pfeilfolge planen und starten. Einzelne Befehle durch Antippen löschen. Konfiguration (Raster, minimale/maximale Weglänge, Hindernisse): L1 (3,1,3,0), L2 (5,2,6,0), L3 (3,2,4,0), L4 (4,3,5,2), L5 (5,4,7,4). Alle Aufgaben lösbar. Nach Schatz bleibt Roboter innerhalb der Runde am erreichten Feld; neue Runde startet zufällig.
+- Safari: 15 echte lokale Geräusche: Hund, Frosch, Glocke, Vogel, Feuerwerk, Katze, Trompete, Polizeisirene (deutsches Martinshorn), Kuh, Affe, Violine, tickende Uhr, Niesen, Toilettenspülung, Elefant. Pegel kindgerecht, Feuerwerk leiser, kurze Ausschnitte mit sanften Übergängen und Pausen. Quellen/Lizenzen in sounds/CREDITS.md dokumentieren.
+- Safari L1/L2: zehn unterschiedliche Zielgeräusche pro Runde. L2–5: zwischen unmittelbar aufeinanderfolgenden Aufgaben drei oder vier der sechs Auswahlbilder austauschen (50/50), übrige behalten, Positionen mischen. L3–5: keine unmittelbare Wiederholung eines Zielgeräuschs aus der vorherigen Aufgabe; innerhalb einer Sequenz unterschiedliche Geräusche, Reihenfolge beim Antworten beachten. Genügend zulässige Ziele garantieren. Manuelle Wiederholung möglich; Antworten erst nach Wiedergabe freigeben.
+
+## Belohnungen und Elternbereich
+- Pro korrekter gelöster Aufgabe, Paar oder Ziel grundsätzlich Sterne entsprechend Levelnummer. Bereits verdiente Sterne auch bei Rundenabbruch erhalten.
+- Kumulativ: 100 Sterne entsprechen einem Diamanten, 1.000 einem Einhorn. Keine Umtauschabzüge; Diamanten/Einhörner werden aus Gesamtsternen berechnet.
+- Dezente weißgraue Belohnungsübersicht, klickbar zur Belohnungsseite. Fortschritt möglichst visuell statt zusätzlicher Zahlen; Sternensammlung als 10×10-Raster, Diamantensammlung und illustrierter Zauberweg mit sechs Stationen.
+- Goldmedaillen je Profil, Spiel und abgeschlossenem Level. Keine Rücksetzung von Medaillen bei Änderungen.
+- Elternbereich pro Profil: Tageszeitlimit (0/5/10/15/20/30 Minuten), Einhörner und Zauberweg separat ein-/ausblendbar; Zauberweg setzt sichtbare Einhörner voraus. Standardmäßig beide sichtbar. Umschalten ändert keine gespeicherten Sterne.
+- Statistik je Spiel und Level: abgeschlossene/gestartete Runden, tatsächlich gesammelte Sterne, Trefferquote. Versuche und Sterne sofort erfassen, auch bei Abbruch. Gesamtquoten nach Anzahl Versuche gewichten. Memory zählt Paarversuche, Wörterbauen einzelne Buchstaben, Ballons Klicks, Safari einzelne Bildantworten, Roboter L1/L2 direkte Schritte bzw. L3–5 ausgeführte Pläne (Implementierung bei Änderungen prüfen).
+
+## Arbeitsweise für neue Chats
+1. Diese Datei, die aktuelle README.md und betroffene Quelldateien auf main lesen; nicht von alten ZIP-Dateien oder Chat-Ausschnitten ausgehen.
+2. Änderungswunsch umsetzen, bestehende Funktionen und UI möglichst unverändert lassen. Keine unnötigen Refactorings oder zusätzlichen Features ohne Auftrag.
+3. Bei Logikänderungen Grenzfälle, Zufallsverteilungen, Wiederholungsregeln, Lösbarkeit und korrekte Statistik prüfen. Bei UI/Audio auch kleine Android-Displays, Navigation, Abbruch, Mute und Offline-Verhalten berücksichtigen.
+4. Bei funktionalen Änderungen Version, Cache und README synchron halten. Dokumentationsänderungen allein benötigen keine App-Versionserhöhung.
+5. Tests tatsächlich durchführen, soweit möglich; nicht durchgeführte Geräte-/Browser-Tests ausdrücklich nennen.
+6. Bei beauftragtem Upload nur vorgesehene Dateien committen, danach Commit und Version prüfen. Bestehenden Nutzerfortschritt schützen.
+7. PROJECT_CONTEXT.md bei dauerhaften neuen Entscheidungen aktualisieren; README.md bleibt chronologisches Changelog. Keine vollständige Chat-Historie hier ansammeln.
