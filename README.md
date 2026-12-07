@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.5
+# Meine Lernwelt v1.20.6
+
+- Geräuschesafari: Autohupe und Türklopfen durch echte Violin- und Trompetenaufnahmen samt 🎻 und 🎺 ersetzt. Zwölf Geräusche, alle Levels und Offline-Wiedergabe bleiben erhalten. Quellen in sounds/CREDITS.md.
+
+## v1.20.5
 
 - Geräuschesafari: automatische Wiedergabe zu Beginn jeder Aufgabe in allen Levels, auch bei deaktivierten automatischen Sprachansagen. Lautsprecher bleibt zum Wiederholen verfügbar.
 
