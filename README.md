@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.4
+# Meine Lernwelt v1.11.5
+
+- Rechenspiel: Bei allen Subtraktionsaufgaben wird nur 1, 2 oder 3 abgezogen, einschließlich Lückenaufgaben. Addition und bisherige Zahlenräume unverändert.
+
+## v1.11.4
 
 - Startseite: schlichte Spielkacheln ohne dekorative Hintergrundkreise, mit plastischer Kante und spürbarem visuellem Druckeffekt. Spielfarben und Symbole unverändert.
 
