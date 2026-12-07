@@ -107,3 +107,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.10 diagonally offset revealed memory cards */
 .home-memory-card.open:nth-child(1){transform:translate(-1px,-2px) rotate(-8deg)}.home-memory-card.open:nth-child(5){transform:translate(1px,2px) rotate(7deg)}
+
+/* v1.11.12 two original memory cards in game headers */
+.heading-memory{display:inline-grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;width:clamp(58px,19vw,84px);vertical-align:middle}.heading-memory .home-memory-card{font-size:clamp(16px,5vw,25px);line-height:1;font-weight:900}

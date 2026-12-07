@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.11
+# Meine Lernwelt v1.11.12
+
+- Memory-Überschrift in Stufenauswahl und Spiel: die ersten beiden Originalkärtchen des Startseitenmotivs (Bär offen, Fragezeichen verdeckt). Gemeinsame Darstellung für Startseite und Überschrift.
+
+## v1.11.11
 
 - Spielüberschriften in Stufenauswahl und Spiel: Aa Bb, + − und 🐻 ❓; Startseitenmotive unverändert.
 
