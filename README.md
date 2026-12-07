@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.16
+# Meine Lernwelt v1.20.17
+
+- Geräuschesafari: Drei zusätzliche Aufnahmen und Motive (🤧 Niesen, 🚽 Toilettenspülung, 🐘 Elefant). Insgesamt 15 Geräusche, offline verfügbar. Alle bisherigen Regeln und Schwierigkeitsstufen bleiben unverändert.
+
+## v1.20.16
 
 - Geräuschesafari: In Level 2–5 werden bei jedem Aufgabenwechsel mit jeweils 50 % Wahrscheinlichkeit drei oder vier der sechs Auswahlbilder ausgetauscht. Keine unmittelbar wiederholten Zielgeräusche in Level 3–5; zehn unterschiedliche Zielgeräusche pro Runde in Level 1–2 bleiben garantiert.
 

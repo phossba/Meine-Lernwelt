@@ -18,3 +18,7 @@ Alle Einzelaufnahmen außer frog.wav, violin.mp3, trumpet.mp3 und siren.mp3 sind
 Lizenznachweise und Zwischenquellen: https://github.com/djfksjd/session-alarm/blob/HEAD/plugins/session-alarm/assets/sounds/sources.json ; https://github.com/karolpiczak/ESC-50/blob/HEAD/LICENSE ; https://github.com/gopherbone/deadball/blob/HEAD/docs/CREDITS.md
 
 Tonejs-Instruments Lizenz: https://github.com/nbrosowsky/tonejs-instruments/blob/master/LICENSE.md ; Sample-Herkunft: https://github.com/nbrosowsky/tonejs-instruments/blob/master/sample-source-info.txt
+
+- sneeze.wav: sneeze.wav – sagetyrtle, https://freesound.org/people/sagetyrtle/sounds/54505/ – CC0. Ausschnitt aus ESC-50: https://github.com/karolpiczak/ESC-50/blob/master/audio/1-54505-A-21.wav ; Wiedergabe gekürzt und im Pegel angepasst.
+- toilet.wav: Toilet Flushed.wav – RutgerMuller, https://freesound.org/people/RutgerMuller/sounds/51170/ – CC0. Ausschnitt aus ESC-50: https://github.com/karolpiczak/ESC-50/blob/master/audio/1-51170-A-18.wav ; Wiedergabe gekürzt und im Pegel angepasst.
+- elephant.mp3: Elephant voice - trumpeting.ogg – தகவலுழவன், https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg – CC0 1.0. Gekürzte, normalisierte MP3-Fassung aus https://github.com/astrelisse/kids-game/blob/HEAD/sounds/elephant.mp3 (Quellnachweis: https://github.com/astrelisse/kids-game/blob/HEAD/sounds/CREDITS.md); Pegel bei Wiedergabe angepasst.
