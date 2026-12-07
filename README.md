@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.2
+# Meine Lernwelt v1.20.3
+
+- Geräuschesafari: alle zwölf synthetischen Klänge durch echte CC0-Tonaufnahmen ersetzt; lokal gespeichert und offline verfügbar. Beim Abspielen kurze Ausschnitte mit angepasstem Pegel, sanften Übergängen und Pausen. Zug- und Sirenen-Emoji an die Aufnahme angepasst. Quellen in sounds/CREDITS.md.
+
+## v1.20.2
 
 - Roboterweg: Spielfeld rund 25 % schmaler und niedriger, Vorleseknopf wie in anderen Spielen oben, separater Rückgängig-Knopf entfernt. Einzelne Befehle bleiben direkt durch Antippen löschbar.
 

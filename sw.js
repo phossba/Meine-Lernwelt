@@ -1,6 +1,6 @@
 'use strict';
-const CACHE='meine-lernwelt-v1.20.2';
-const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
+const CACHE='meine-lernwelt-v1.20.3';
+const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./sounds/dog.wav','./sounds/frog.wav','./sounds/cat.wav','./sounds/cow.wav','./sounds/bell.wav','./sounds/bird.wav','./sounds/train.wav','./sounds/knock.wav','./sounds/siren.wav','./sounds/rain.wav','./sounds/horn.wav','./sounds/clock.wav'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
