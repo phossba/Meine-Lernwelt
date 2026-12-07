@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.15
+# Meine Lernwelt v1.11.16
+
+- Elternansicht: dritte Tabelle für Trefferquoten je Spiel und Level, inklusive nach Versuchszahl gewichteter Gesamtsummen. Richtige und falsche Versuche werden sofort gespeichert, auch bei abgebrochenen Runden. Memory zählt Paarversuche, Wörterbauen einzelne Buchstaben und Ballonspiel angeklickte Ballons. Historische Trefferquoten nicht rekonstruierbar.
+
+## v1.11.15
 
 - Elternansicht: je Profil zwei Tabellen für gestartete/abgeschlossene Runden und tatsächlich verdiente Sterne je Spiel und Level, einschließlich Summen. Sterne aus abgebrochenen Runden werden erfasst; historische Werte bleiben erhalten, sind aber nicht nach Level rekonstruierbar.
 

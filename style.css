@@ -116,3 +116,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.15 per-profile level statistics */
 .parent-game-stats{margin:18px 0 8px;display:grid;gap:14px;min-width:0}.parent-table-wrap{overflow-x:auto;max-width:100%;border:1px solid #dfe7dd;border-radius:12px;background:#fffefa}.parent-game-table{width:100%;border-collapse:collapse;font-size:clamp(11px,3vw,14px);font-variant-numeric:tabular-nums;white-space:nowrap}.parent-game-table caption{text-align:left;font-weight:800;padding:10px 8px;color:#315b45;background:#eaf1e5}.parent-game-table th,.parent-game-table td{padding:8px 4px;text-align:right;border-bottom:1px solid #e6ebe2}.parent-game-table th:first-child{text-align:left;padding-left:8px}.parent-game-table thead th,.parent-game-table tfoot{background:#f0f4e9}.parent-game-table tbody td{color:#718077}.parent-game-table tbody td.has-data{color:#315b45;font-weight:750;background:#edf5e6}.parent-game-table td:last-child,.parent-game-table tfoot td{font-weight:800;color:#315b45}.parent-game-table tr:last-child td,.parent-game-table tfoot th{border-bottom:0}.parent-stats-note{font-size:12px;line-height:1.45;color:#617367;margin:0}
+
+/* v1.11.16 accuracy statistics */
+.parent-accuracy-table td{white-space:nowrap}.parent-accuracy-table tbody td.has-data{background:#edf5e6;color:#315b45}
