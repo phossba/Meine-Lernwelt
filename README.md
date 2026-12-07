@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.8
+# Meine Lernwelt v1.20.9
+
+- Roboterweg: Level 1 unverändert; neues Level 2 direkte Steuerung auf 5 × 5 ohne Hindernisse (2–6 Schritte). Bisherige Levels 2–4 werden zu Levels 3–5. Bisheriges Level 5 entfällt. Gespeicherte Statistiken und Medaillen bleiben unverändert unter ihren bisherigen Levelnummern.
+
+## v1.20.8
 
 - Geräuschesafari: bisherige Polizeisirene durch eine echte Aufnahme eines deutschen Martinshorns der Polizei Essen ersetzt (Work With Sounds, CC BY 4.0). Das Polizeiauto-Emoji bleibt erhalten; Wiedergabe lokal und offline.
 
