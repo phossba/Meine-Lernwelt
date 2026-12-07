@@ -98,3 +98,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.7 rewards and completed levels */
 .level-pill.rich{position:relative;gap:clamp(4px,1.5vw,12px)}.level-pill.rich .level-reward{font-size:clamp(14px,4vw,20px);font-weight:800;white-space:nowrap;color:#79591b}.level-pill.rich .level-medal{display:inline-grid;place-items:center;min-width:1.6em;font-size:clamp(20px,6vw,30px);line-height:1.2}
+
+/* v1.11.8 simplified level chooser */
+.level-pill.rich .level-dots{flex:1;font-size:clamp(23px,6.5vw,32px);letter-spacing:clamp(2px,1vw,5px);font-weight:900;line-height:1.2;color:#426b53}.level-pill.rich .level-reward{flex:none}.level-pill.rich .level-medal{flex:none}

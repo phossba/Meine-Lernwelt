@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='meine-lernwelt-v1.11.7';
+const CACHE='meine-lernwelt-v1.11.8';
 const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
