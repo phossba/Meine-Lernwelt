@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.7
+# Meine Lernwelt v1.20.8
+
+- Geräuschesafari: bisherige Polizeisirene durch eine echte Aufnahme eines deutschen Martinshorns der Polizei Essen ersetzt (Work With Sounds, CC BY 4.0). Das Polizeiauto-Emoji bleibt erhalten; Wiedergabe lokal und offline.
+
+## v1.20.7
 
 - Geräuschesafari: Level 1 = 1 Geräusch / 3 Bilder; Level 2 = 1 / 6; Level 3 = 2 / 6; Level 4 = 3 / 6; Level 5 = 4 / 6. Bestehende Regeln zur Abwechslung bleiben erhalten.
 
