@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.11
+# Meine Lernwelt v1.20.12
+
+- Geräuschesafari: Zug durch Feuerwerk (🎆) und eine echte Feuerwerksaufnahme mit Knall und Zischen ersetzt. Reduzierter Spitzenpegel für das Feuerwerksgeräusch; lokal und offline verfügbar. Zwölf Motive und alle Schwierigkeitsstufen bleiben erhalten.
+
+## v1.20.11
 
 - Elternbereich: Einhörner und Zauberweg pro Kinderprofil ein- und ausblendbar. Sterne und Diamanten bleiben sichtbar. Der Zauberweg setzt sichtbare Einhörner voraus; beim Ausblenden der Einhörner wird auch der Zauberweg deaktiviert und kann später separat wieder aktiviert werden. Bestehende und neue Profile zeigen standardmäßig alle Belohnungen. Sterne und daraus berechnete Fortschritte bleiben beim Umschalten unverändert. Kindansichten und Fortschrittsanzeigen berücksichtigen die Einstellungen.
 
