@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.10
+# Meine Lernwelt v1.20.11
+
+- Elternbereich: Einhörner und Zauberweg pro Kinderprofil ein- und ausblendbar. Sterne und Diamanten bleiben sichtbar. Der Zauberweg setzt sichtbare Einhörner voraus; beim Ausblenden der Einhörner wird auch der Zauberweg deaktiviert und kann später separat wieder aktiviert werden. Bestehende und neue Profile zeigen standardmäßig alle Belohnungen. Sterne und daraus berechnete Fortschritte bleiben beim Umschalten unverändert. Kindansichten und Fortschrittsanzeigen berücksichtigen die Einstellungen.
+
+## v1.20.10
 
 - Roboterweg: Innerhalb einer Runde bleibt der Roboter nach jedem erreichten Schatz auf seiner Position. Die nächste Aufgabe beginnt auf genau diesem Feld, mit neuem Schatz und gegebenenfalls neu verteilten Hindernissen. Weglängen und Lösbarkeit bleiben gewährleistet. Neue Runden beginnen zufällig.
 
