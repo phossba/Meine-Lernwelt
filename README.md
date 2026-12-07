@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.12
+# Meine Lernwelt v1.11.13
+
+- Rundenabschluss: Krone statt Pflänzchen als Button zur Belohnungsseite.
+
+## v1.11.12
 
 - Memory-Überschrift in Stufenauswahl und Spiel: die ersten beiden Originalkärtchen des Startseitenmotivs (Bär offen, Fragezeichen verdeckt). Gemeinsame Darstellung für Startseite und Überschrift.
 
