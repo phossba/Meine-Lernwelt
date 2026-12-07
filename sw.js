@@ -1,6 +1,6 @@
 'use strict';
-const CACHE='meine-lernwelt-v1.20.12';
-const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./sounds/dog.wav','./sounds/frog.wav','./sounds/cat.wav','./sounds/cow.wav','./sounds/bell.wav','./sounds/bird.wav','./sounds/fireworks.wav','./sounds/trumpet.mp3','./sounds/siren.mp3','./sounds/rain.wav','./sounds/violin.mp3','./sounds/clock.wav'];
+const CACHE='meine-lernwelt-v1.20.13';
+const ASSETS=['./','./index.html','./style.css','./app.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./sounds/dog.wav','./sounds/frog.wav','./sounds/cat.wav','./sounds/cow.wav','./sounds/bell.wav','./sounds/bird.wav','./sounds/fireworks.wav','./sounds/trumpet.mp3','./sounds/siren.mp3','./sounds/monkey.mp3','./sounds/violin.mp3','./sounds/clock.wav'];
 const absolute=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);

@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.12
+# Meine Lernwelt v1.20.13
+
+- Geräuschesafari: Regen durch Affe (🐒) mit Affenlaut ersetzt. Zwölf Motive, Schwierigkeitsstufen und Offline-Wiedergabe bleiben erhalten. Quelle in sounds/CREDITS.md.
+
+## v1.20.12
 
 - Geräuschesafari: Zug durch Feuerwerk (🎆) und eine echte Feuerwerksaufnahme mit Knall und Zischen ersetzt. Reduzierter Spitzenpegel für das Feuerwerksgeräusch; lokal und offline verfügbar. Zwölf Motive und alle Schwierigkeitsstufen bleiben erhalten.
 
