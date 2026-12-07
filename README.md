@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.9
+# Meine Lernwelt v1.11.10
+
+- Startseite: Buchstaben Aa Bb; zwei offene Memory-Karten diagonal angeordnet und leicht gedreht.
+
+## v1.11.9
 
 - Startseite: Aa Bc, Plus und Minus sowie ein Mini-Memory mit sechs Karten (vier verdeckt, zwei offen). Andere Spielsymbole und Spielfunktionen unverändert.
 

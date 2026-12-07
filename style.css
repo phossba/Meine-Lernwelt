@@ -104,3 +104,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.9 home game illustrations */
 .home-letters{font-size:clamp(25px,7vw,46px);white-space:nowrap;letter-spacing:-.04em}.home-math{font-size:clamp(38px,11vw,64px);white-space:nowrap;letter-spacing:.03em}.home-memory{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;width:clamp(78px,25vw,112px)}.home-memory-card{aspect-ratio:1;border-radius:6px;display:grid;place-items:center;box-shadow:0 2px 0 #0002;font-size:clamp(15px,4.7vw,23px)}.home-memory-card.covered{background:#78a77d;border:1px solid #5b8c63;color:#fff}.home-memory-card.covered:before{content:'?';font-size:.85em}.home-memory-card.open{background:#fffefa;border:1px solid #b7cfb1}
+
+/* v1.11.10 diagonally offset revealed memory cards */
+.home-memory-card.open:nth-child(1){transform:translate(-1px,-2px) rotate(-8deg)}.home-memory-card.open:nth-child(5){transform:translate(1px,2px) rotate(7deg)}
