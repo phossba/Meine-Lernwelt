@@ -1,4 +1,9 @@
-# Meine Lernwelt v1.11.6
+# Meine Lernwelt v1.11.7
+
+- Alle Spiele: Sterne pro gelöster Aufgabe, gefundenem Memory-Paar oder richtigem Ballon entsprechen der Levelnummer. Bestehender Abzug bei falschen Ballons bleibt ein Stern aus der laufenden Runde.
+- Stufenauswahl zeigt Sternwert und goldene Medaille für abgeschlossene Stufen je Kinderprofil und Spiel. Alte Statistiken bleiben erhalten; frühere Stufenabschlüsse waren nicht einzeln gespeichert.
+
+## v1.11.6
 
 - Zählspiel, Stufe 5: Neben dem Zehnerfeld steht die passende Ergänzungsrechnung (z. B. 6 + ? = 10).
 

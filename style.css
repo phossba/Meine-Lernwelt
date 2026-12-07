@@ -95,3 +95,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.6 ten-frame and matching equation side by side */
 .ten-complement{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(5px,2vw,16px);width:min(100%,620px);min-width:0}.ten-complement .ten-frame{width:100%;min-width:0;gap:3px;padding:4px}.ten-complement .ten-cell{font-size:clamp(12px,4vw,30px);border-radius:5px}.question .ten-complement .ten-equation{font-size:clamp(16px,5vw,36px);white-space:nowrap;line-height:1.2;text-align:center;letter-spacing:-.03em}.question:has(.ten-complement){padding-inline:8px}
+
+/* v1.11.7 rewards and completed levels */
+.level-pill.rich{position:relative;gap:clamp(4px,1.5vw,12px)}.level-pill.rich .level-reward{font-size:clamp(14px,4vw,20px);font-weight:800;white-space:nowrap;color:#79591b}.level-pill.rich .level-medal{display:inline-grid;place-items:center;min-width:1.6em;font-size:clamp(20px,6vw,30px);line-height:1.2}
