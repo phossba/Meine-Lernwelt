@@ -119,3 +119,6 @@ footer span:first-child{visibility:hidden}
 
 /* v1.11.16 accuracy statistics */
 .parent-accuracy-table td{white-space:nowrap}.parent-accuracy-table tbody td.has-data{background:#edf5e6;color:#315b45}
+
+/* v1.11.17 breathing room after the totals column in all parent tables */
+.parent-game-table tr>th:last-child,.parent-game-table tr>td:last-child{padding-right:16px}

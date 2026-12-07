@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION='1.11.16';
+const APP_VERSION='1.11.17';
 function showAppVersion(){let el=document.getElementById('app-version');if(!el){el=document.createElement('span');el.id='app-version';el.className='app-version';document.querySelector('header .homebrand').append(el)}el.textContent='v'+APP_VERSION;el.setAttribute('aria-label','Version '+APP_VERSION);const footer=document.querySelector('footer');if(footer){const old=footer.lastElementChild;if(old&&old.tagName==='SPAN')old.remove()}}
 
 const $=s=>document.querySelector(s), app=$('#app');

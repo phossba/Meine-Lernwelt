@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.16
+# Meine Lernwelt v1.11.17
+
+- Elternansicht: mehr rechter Innenabstand nach der Summenspalte in allen drei Statistiktabellen.
+
+## v1.11.16
 
 - Elternansicht: dritte Tabelle für Trefferquoten je Spiel und Level, inklusive nach Versuchszahl gewichteter Gesamtsummen. Richtige und falsche Versuche werden sofort gespeichert, auch bei abgebrochenen Runden. Memory zählt Paarversuche, Wörterbauen einzelne Buchstaben und Ballonspiel angeklickte Ballons. Historische Trefferquoten nicht rekonstruierbar.
 
