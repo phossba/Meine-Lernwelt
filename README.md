@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.11.5
+# Meine Lernwelt v1.11.6
+
+- Zählspiel, Stufe 5: Neben dem Zehnerfeld steht die passende Ergänzungsrechnung (z. B. 6 + ? = 10).
+
+## v1.11.5
 
 - Rechenspiel: Bei allen Subtraktionsaufgaben wird nur 1, 2 oder 3 abgezogen, einschließlich Lückenaufgaben. Addition und bisherige Zahlenräume unverändert.
 
