@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.6
+# Meine Lernwelt v1.20.7
+
+- Geräuschesafari: Level 1 = 1 Geräusch / 3 Bilder; Level 2 = 1 / 6; Level 3 = 2 / 6; Level 4 = 3 / 6; Level 5 = 4 / 6. Bestehende Regeln zur Abwechslung bleiben erhalten.
+
+## v1.20.6
 
 - Geräuschesafari: Autohupe und Türklopfen durch echte Violin- und Trompetenaufnahmen samt 🎻 und 🎺 ersetzt. Zwölf Geräusche, alle Levels und Offline-Wiedergabe bleiben erhalten. Quellen in sounds/CREDITS.md.
 
