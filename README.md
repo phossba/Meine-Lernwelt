@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.1
+# Meine Lernwelt v1.20.2
+
+- Roboterweg: Spielfeld rund 25 % schmaler und niedriger, Vorleseknopf wie in anderen Spielen oben, separater Rückgängig-Knopf entfernt. Einzelne Befehle bleiben direkt durch Antippen löschbar.
+
+## v1.20.1
 
 - Roboterweg: Steuerpfeile als gleich große SVG-Symbole in Kreuzanordnung. Auch Pfeile in der Befehlsfolge einheitlich.
 
