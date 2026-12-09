@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.20
+# Meine Lernwelt v1.21.0
+
+- Buchstabendetektiv: abgestimmter Wortschatz von 48 auf 145 Wort-Emoji-Paare erweitert (99 neue, Traube und Falter entfernt). Level 1–2 unverändert; Level 3 mit 126 Wörtern und 22 Anfangsbuchstaben. Level 4–5: 85 kurze Bauwörter und 145 Lesewörter, je fünf Aufgaben pro Modus; Lesemischung aus zwei leichten, zwei mittleren und einer anspruchsvollen Aufgabe. Keine wiederholten Zielwörter oder Ziel-Emojis innerhalb einer Runde; ähnliche Bildbezeichnungen werden als konkurrierende Leseantworten vermieden.
+
+## v1.20.20
 
 - Levelauswahl: Neben der Medaille steht jetzt die Anzahl vollständig abgeschlossener Runden pro Spiel und Level. Vorhandene Statistik wird direkt verwendet; bei älteren Medaillen ohne Rundenzahl wird mindestens 1 angezeigt. Nicht abgeschlossene Levels bleiben ohne Medaille.
 
