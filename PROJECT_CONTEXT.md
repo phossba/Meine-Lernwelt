@@ -52,6 +52,29 @@ Alle Spiele haben fünf Level. Normalerweise zehn Aufgaben pro Runde; Memory zä
 - Safari: 15 echte lokale Geräusche: Hund, Frosch, Glocke, Vogel, Feuerwerk, Katze, Trompete, Polizeisirene (deutsches Martinshorn), Kuh, Affe, Violine, tickende Uhr, Niesen, Toilettenspülung, Elefant. Pegel kindgerecht, Feuerwerk leiser, kurze Ausschnitte mit sanften Übergängen und Pausen. Quellen/Lizenzen in sounds/CREDITS.md dokumentieren.
 - Safari L1/L2: zehn unterschiedliche Zielgeräusche pro Runde. L2–5: zwischen unmittelbar aufeinanderfolgenden Aufgaben drei oder vier der sechs Auswahlbilder austauschen (50/50), übrige behalten, Positionen mischen. L3–5: keine unmittelbare Wiederholung eines Zielgeräuschs aus der vorherigen Aufgabe; innerhalb einer Sequenz unterschiedliche Geräusche, Reihenfolge beim Antworten beachten. Genügend zulässige Ziele garantieren. Manuelle Wiederholung möglich; Antworten erst nach Wiedergabe freigeben.
 
+## Geplante Erweiterung: Buchstabendetektiv (09.12.2026, noch nicht implementiert)
+
+Verbindlich abgestimmter Wortschatz: 145 Wörter (46 bisherige, 99 neue). Falter 🦋 und Traube 🍇 werden entfernt.
+
+### Vollständige Wort-Emoji-Liste
+- **Beibehalten (46):** 🐱 Katze, 🐶 Hund, 🐭 Maus, 🐟 Fisch, 🐻 Bär, 🦁 Löwe, 🐸 Frosch, 🐰 Hase, 🦊 Fuchs, 🐼 Panda, 🐯 Tiger, 🦓 Zebra, 🐘 Elefant, 🦉 Eule, 🐝 Biene, 🐦 Vogel, 🦒 Giraffe, 🍎 Apfel, 🍐 Birne, 🍌 Banane, 🍋 Zitrone, 🍒 Kirsche, 🥝 Kiwi, 🥕 Karotte, 🍞 Brot, 🥚 Ei, 🧃 Saft, 🚗 Auto, 🚲 Fahrrad, 🚌 Bus, 🚆 Zug, 🚀 Rakete, 🌙 Mond, ☀️ Sonne, ⭐ Stern, 🌹 Rose, 🌳 Baum, 🏠 Haus, ⚽ Ball, 👑 Krone, 🧢 Mütze, 🕯️ Kerze, 🛏️ Bett, 🚪 Tür, 📕 Buch, 🧦 Socke.
+- **Neu – Tiere (19):** 🐬 Delfin, 🦕 Dino, 🦔 Igel, 🦏 Nashorn, 🐒 Affe, 🐐 Ziege, 🐌 Schnecke, 🦆 Ente, 🐋 Wal, 🐀 Ratte, 🦄 Einhorn, 🐺 Wolf, 🦙 Lama, 🦭 Robbe, 🐄 Kuh, 🐖 Schwein, 🐑 Schaf, 🦀 Krabbe, 🦜 Papagei.
+- **Neu – Essen und Trinken (18):** 🍊 Orange, 🍅 Tomate, 🍕 Pizza, 🍝 Nudeln, 🥗 Salat, 🥣 Suppe, 🧀 Käse, 🥛 Milch, 🍚 Reis, 🍯 Honig, 🍉 Melone, 🍓 Erdbeere, 🥔 Kartoffel, 🍰 Kuchen, 🍦 Eis, 🥨 Brezel, 🥒 Gurke, 🌽 Mais.
+- **Neu – Fahrzeuge (7):** 🛸 Ufo, 🚕 Taxi, 🚜 Traktor, ✈️ Flugzeug, 🚢 Schiff, 🛶 Kanu, 🛴 Roller.
+- **Neu – Natur (9):** ☁️ Wolke, 🌈 Regenbogen, 🏝️ Insel, 🔥 Feuer, 🌊 Welle, 🍄 Pilz, 🏔️ Berg, 🌵 Kaktus, ❄️ Schnee.
+- **Neu – Alltag (30):** 🧥 Jacke, 🪀 Jojo, ⌚ Uhr, 🧸 Teddy, 🪁 Drachen, 🪜 Leiter, 🔑 Schlüssel, 💡 Lampe, 📷 Kamera, 🧼 Seife, 🥫 Dose, 🪣 Eimer, 👖 Hose, 👗 Kleid, 👒 Hut, 👓 Brille, 🥄 Löffel, ✂️ Schere, 🪥 Zahnbürste, 🖊️ Stift, 🎒 Rucksack, 🎁 Geschenk, 🎈 Ballon, 🧩 Puzzle, 🪞 Spiegel, 🔔 Glocke, 🥁 Trommel, 🧹 Besen, 🪑 Stuhl, 🧺 Korb.
+- **Neu – Körperteile (9):** 👃 Nase, 👂 Ohr, 🦶 Fuß, ✋ Hand, 👄 Mund, 🦵 Bein, 🦷 Zahn, 👁️ Auge, 💪 Arm.
+- **Neu – Weitere Begriffe (7):** 🤖 Roboter, 👸 Prinzessin, 🏰 Burg, 💎 Diamant, ❤️ Herz, 🧚 Fee, ⛄ Schneemann.
+
+### Pädagogische Auswahl und Spielregeln
+- L1/L2 unverändert: ausschließlich einzelne Buchstaben.
+- L3: erweiterter Wortpool; bisherige Ausschlüsse für St, Sp, Sch, Ch, Ei, Eu und Au beibehalten. 22 Anfangsbuchstaben: A, B, D, E, F, G, H, I, J, K, L, M, N, O, P, R, S, T, U, V, W, Z. C, Q, X, Y nicht erzwingen.
+- L4/L5 Wörterbauen: eigener pädagogisch gefilterter Pool kurzer, möglichst lautnaher Wörter (bisher maximal fünf Buchstaben, keine Umlaute oder ß). Besonders geeignet sind z. B. Dino, Lama, Igel, Nase, Jojo, Hase, Rose, Wal, Kanu, Ufo, Hut, Dose, Hose, Lampe, Panda, Bus, Zug und Salat. Doppelbuchstaben, Diphthonge, Dehnungs-h, Auslautverhärtung und schwierige Laut-Buchstaben-Zuordnungen bewusst berücksichtigen; nicht pauschal jedes kurze Wort aufnehmen.
+- L4/L5 Lesen: größerer Pool, nach leicht (Wal, Bus, Nase, Dino), mittel (Tomate, Delfin, Brezel) und anspruchsvoll (Regenbogen, Zahnbürste, Prinzessin) differenzieren. Konkrete Zuordnung aller Wörter und Mischung der Schwierigkeitsgruppen bei der Umsetzung festlegen. L4 nur Großbuchstaben, L5 Groß-/Kleinschreibung. Je fünf Lese- und Bauaufgaben pro Runde beibehalten.
+- Mehrdeutige Emojis (z. B. Ratte/Maus, Mütze/Kappe, Welle/Meer, Dose/Konserve, Arm/Muskel) berücksichtigen, besonders bei Leseaufgaben ohne vorgelesenes Zielwort. Die abgestimmte Liste nicht eigenmächtig kürzen.
+- Keine Wiederholungen innerhalb eines Zehner-Sets: L1/L2 unterschiedliche Zielbuchstaben; L3 zehn unterschiedliche Zielwörter, Ziel-Emojis und Anfangsbuchstaben; L4/L5 zehn unterschiedliche Zielwörter und Ziel-Emojis über Lesen und Wörterbauen hinweg. Einzelne Buchstaben innerhalb von Wörtern und Antwortalternativen dürfen sich wiederholen. Zwischen Runden sind Wiederholungen erlaubt.
+- Nicht gewählte neue Vorschläge: Qualle, Wurst, Hubschrauber, Tulpe, Blatt, Sofa, Stiefel, Besteck, Kamm, Flöte, Weihnachtsmann, CD, Yoga, Xylophon.
+
 ## Belohnungen und Elternbereich
 - Pro korrekter gelöster Aufgabe, Paar oder Ziel grundsätzlich Sterne entsprechend Levelnummer. Bereits verdiente Sterne auch bei Rundenabbruch erhalten.
 - Kumulativ: 100 Sterne entsprechen einem Diamanten, 1.000 einem Einhorn. Keine Umtauschabzüge; Diamanten/Einhörner werden aus Gesamtsternen berechnet.
