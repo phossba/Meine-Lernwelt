@@ -42,6 +42,7 @@ Alle Spiele haben fünf Level. Normalerweise zehn Aufgaben pro Runde; Memory zä
 | Geräuschesafari (safari) | 1 Ton / 3 Bilder | 1 / 6 | 2 / 6 | 3 / 6 | 4 / 6 |
 
 ### Besondere Spielregeln
+- Buchstaben L1–3: zehn unterschiedliche Zielbuchstaben pro Runde (Groß-/Kleinschreibung zählt als derselbe Buchstabe). L4/L5: zehn unterschiedliche Zielwörter über beide Aufgabenarten hinweg; einzelne Buchstaben innerhalb von Wörtern und Antwortalternativen dürfen sich wiederholen.
 - Buchstaben L4/L5: je fünf Aufgaben pro Runde in den Modi Wörterbauen und Lesen, gemischt. Groß-/Kleinschreibung entsprechend Level erhalten.
 - Zählen: übersichtliche gleichmäßige Gruppen, Vergleichssymbole groß und vertikal gruppiert; L5 Zehnerfeld plus passende Ergänzungsrechnung.
 - Rechnen: regulärer Ergebnisraum L1 bis 5, sonst bis 10; gezielte Verdopplungen bei 50 % der Additionsauswahl (L1 bis 2+2, sonst bis 6+6). Subtraktion nur 1–3 abziehen. L5 Lücke ausschließlich im zweiten Operanden.
