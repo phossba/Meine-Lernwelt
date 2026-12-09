@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.17
+# Meine Lernwelt v1.20.18
+
+- Elternbereich: Spiele pro Kinderprofil einzeln aktivieren oder deaktivieren. Bei neuen und bisherigen Profilen ohne gespeicherte Spieleauswahl ist zunächst nur der Buchstabendetektiv aktiv. Deaktivierte Spiele werden auf der Startseite ausgeblendet; Sterne, Medaillen und Statistiken bleiben erhalten.
+
+## v1.20.17
 
 - Geräuschesafari: Drei zusätzliche Aufnahmen und Motive (🤧 Niesen, 🚽 Toilettenspülung, 🐘 Elefant). Insgesamt 15 Geräusche, offline verfügbar. Alle bisherigen Regeln und Schwierigkeitsstufen bleiben unverändert.
 
