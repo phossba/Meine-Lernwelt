@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION='1.20.20';
+const APP_VERSION='1.21.0';
 function showAppVersion(){let el=document.getElementById('app-version');if(!el){el=document.createElement('span');el.id='app-version';el.className='app-version';document.querySelector('header .homebrand').append(el)}el.textContent='v'+APP_VERSION;el.setAttribute('aria-label','Version '+APP_VERSION);const footer=document.querySelector('footer');if(footer){const old=footer.lastElementChild;if(old&&old.tagName==='SPAN')old.remove()}}
 
 const $=s=>document.querySelector(s), app=$('#app');
@@ -54,8 +54,8 @@ function choices(correct,pool,n=3){return shuffle([correct,...shuffle([...new Se
 function numChoices(n,max){return choices(n,Array.from({length:max+1},(_,i)=>i).sort((a,b)=>Math.abs(a-n)-Math.abs(b-n)).slice(0,Math.min(max+1,7)))}
 const LETTERS='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''), SIMPLE='ABEFHIKLMNOPRSTUWZ'.split(''), CONF={B:['d','p'],D:['b','p'],P:['q','b'],Q:['g','p'],M:['n','w'],N:['m','h'],I:['l','j'],G:['q','j'],R:['n','h'],H:['n','k'],U:['v','n']};
 // Unambiguous, familiar picture words. For spelling, use short words without umlauts or ß.
-const WORDS=[['🐱','Katze'],['🐶','Hund'],['🐭','Maus'],['🐟','Fisch'],['🐻','Bär'],['🦁','Löwe'],['🐸','Frosch'],['🐰','Hase'],['🦊','Fuchs'],['🐼','Panda'],['🐯','Tiger'],['🦓','Zebra'],['🐘','Elefant'],['🦉','Eule'],['🐝','Biene'],['🍎','Apfel'],['🍐','Birne'],['🍌','Banane'],['🍋','Zitrone'],['🍇','Traube'],['🍒','Kirsche'],['🥝','Kiwi'],['🥕','Karotte'],['🍞','Brot'],['🥚','Ei'],['🏠','Haus'],['🚗','Auto'],['🚲','Fahrrad'],['🚌','Bus'],['🚆','Zug'],['🚀','Rakete'],['🌙','Mond'],['☀️','Sonne'],['⭐','Stern'],['🌹','Rose'],['🌳','Baum'],['⚽','Ball'],['👑','Krone'],['🧢','Mütze'],['🕯️','Kerze'],['🛏️','Bett'],['🚪','Tür'],['📕','Buch'],['🧦','Socke'],['🧃','Saft'],['🐦','Vogel'],['🦒','Giraffe'],['🦋','Falter']];
-const SPELL_WORDS=WORDS.filter(([,w])=>/^[A-Za-z]{2,5}$/.test(w)&&!['Fisch','Fuchs','Biene','Traube','Buch','Falter'].includes(w));
+const WORDS=[["🐱","Katze"],["🐶","Hund"],["🐭","Maus"],["🐟","Fisch"],["🐻","Bär"],["🦁","Löwe"],["🐸","Frosch"],["🐰","Hase"],["🦊","Fuchs"],["🐼","Panda"],["🐯","Tiger"],["🦓","Zebra"],["🐘","Elefant"],["🦉","Eule"],["🐝","Biene"],["🐦","Vogel"],["🦒","Giraffe"],["🍎","Apfel"],["🍐","Birne"],["🍌","Banane"],["🍋","Zitrone"],["🍒","Kirsche"],["🥝","Kiwi"],["🥕","Karotte"],["🍞","Brot"],["🥚","Ei"],["🧃","Saft"],["🚗","Auto"],["🚲","Fahrrad"],["🚌","Bus"],["🚆","Zug"],["🚀","Rakete"],["🌙","Mond"],["☀️","Sonne"],["⭐","Stern"],["🌹","Rose"],["🌳","Baum"],["🏠","Haus"],["⚽","Ball"],["👑","Krone"],["🧢","Mütze"],["🕯️","Kerze"],["🛏️","Bett"],["🚪","Tür"],["📕","Buch"],["🧦","Socke"],["🐬","Delfin"],["🦕","Dino"],["🦔","Igel"],["🦏","Nashorn"],["🐒","Affe"],["🐐","Ziege"],["🐌","Schnecke"],["🦆","Ente"],["🐋","Wal"],["🐀","Ratte"],["🦄","Einhorn"],["🐺","Wolf"],["🦙","Lama"],["🦭","Robbe"],["🐄","Kuh"],["🐖","Schwein"],["🐑","Schaf"],["🦀","Krabbe"],["🦜","Papagei"],["🍊","Orange"],["🍅","Tomate"],["🍕","Pizza"],["🍝","Nudeln"],["🥗","Salat"],["🥣","Suppe"],["🧀","Käse"],["🥛","Milch"],["🍚","Reis"],["🍯","Honig"],["🍉","Melone"],["🍓","Erdbeere"],["🥔","Kartoffel"],["🍰","Kuchen"],["🍦","Eis"],["🥨","Brezel"],["🥒","Gurke"],["🌽","Mais"],["🛸","Ufo"],["🚕","Taxi"],["🚜","Traktor"],["✈️","Flugzeug"],["🚢","Schiff"],["🛶","Kanu"],["🛴","Roller"],["☁️","Wolke"],["🌈","Regenbogen"],["🏝️","Insel"],["🔥","Feuer"],["🌊","Welle"],["🍄","Pilz"],["🏔️","Berg"],["🌵","Kaktus"],["❄️","Schnee"],["🧥","Jacke"],["🪀","Jojo"],["⌚","Uhr"],["🧸","Teddy"],["🪁","Drachen"],["🪜","Leiter"],["🔑","Schlüssel"],["💡","Lampe"],["📷","Kamera"],["🧼","Seife"],["🥫","Dose"],["🪣","Eimer"],["👖","Hose"],["👗","Kleid"],["👒","Hut"],["👓","Brille"],["🥄","Löffel"],["✂️","Schere"],["🪥","Zahnbürste"],["🖊️","Stift"],["🎒","Rucksack"],["🎁","Geschenk"],["🎈","Ballon"],["🧩","Puzzle"],["🪞","Spiegel"],["🔔","Glocke"],["🥁","Trommel"],["🧹","Besen"],["🪑","Stuhl"],["🧺","Korb"],["👃","Nase"],["👂","Ohr"],["🦶","Fuß"],["✋","Hand"],["👄","Mund"],["🦵","Bein"],["🦷","Zahn"],["👁️","Auge"],["💪","Arm"],["🤖","Roboter"],["👸","Prinzessin"],["🏰","Burg"],["💎","Diamant"],["❤️","Herz"],["🧚","Fee"],["⛄","Schneemann"]];
+const SPELL_WORDS=WORDS.filter(([,w])=>/^[A-Za-z]{2,5}$/.test(w)&&!['Fisch','Fuchs','Biene','Buch'].includes(w));
 const INITIAL_WORDS=WORDS.filter(([,w])=>! /^(St|Sp|Sch|Ch|Ei|Eu|Au)/.test(w));
 const wordImage=emoji=>`<span class="word-emoji" aria-hidden="true">${emoji}</span>`;
 const OBJECTS=['🍎','🍓','🐥','🐟','🌷','⭐','🐞','🍐','🦋','🍒'];
@@ -79,11 +79,17 @@ function makeSearch(l){
  if(l===5){const sets=[['b','d','p','q'],['M','N','W'],['6','9'],['E','F'],['O','Q']];const set=pick(sets),common=pick(set);correct=pick(set.filter(x=>x!==common));opts=shuffle([correct,...Array(11).fill(common)]);html='';spoken='Welches Zeichen ist anders? Schau ganz genau hin!'}
  return {html,opts,correct,spoken,prompt:spoken,search:true}
 }
+// Reading difficulty: short transparent words first; long words and complex clusters later.
+const readingDifficulty=w=>w.length>=8||['Schnecke','Schwein','Schaf','Schiff','Schnee','Schere','Schlüssel','Stuhl','Stift','Spiegel','Frosch','Fuchs','Fisch'].includes(w)?2:w.length<=4||['Katze','Hase','Panda','Zebra','Rose','Sonne','Lama','Lampe','Salat','Dose','Hose','Nase'].includes(w)?0:1;
+const READING_POOLS=[0,1,2].map(d=>WORDS.filter(([,w])=>readingDifficulty(w)===d));
+// Avoid competing names for visually similar or ambiguous emoji motifs.
+const WORD_CONFUSIONS=[['Maus','Ratte'],['Mütze','Hut'],['Welle','Feuer'],['Dose','Suppe'],['Arm','Hand','Bein','Fuß'],['Eule','Vogel','Papagei'],['Dino','Nashorn'],['Ball','Ballon'],['Brot','Brezel'],['Auto','Taxi'],['Zug','Bus'],['Schnee','Schneemann'],['Käse','Kuchen'],['Stern','Sonne']];
+function readingAlternatives(label){const excluded=new Set(WORD_CONFUSIONS.filter(g=>g.includes(label)).flat());return shuffle(WORDS.map(x=>x[1]).filter(w=>w!==label&&!excluded.has(w))).sort((a,b)=>Math.abs(a.length-label.length)-Math.abs(b.length-label.length)).slice(0,12)}
 function letterRoundTargets(l,modes=[]){
  if(l<=2)return shuffle(l===1?[...SIMPLE]:[...LETTERS]).slice(0,10);
  if(l===3){const initials=shuffle([...new Set(INITIAL_WORDS.map(([,w])=>w[0]))]).slice(0,10);return initials.map(ch=>pick(INITIAL_WORDS.filter(([,w])=>w[0]===ch)))}
- const used=new Set();
- return modes.map(mode=>{const pool=mode==='build'?SPELL_WORDS:WORDS;const target=pick(pool.filter(([,w])=>!used.has(w)));used.add(target[1]);return target});
+ const used=new Set(),emojis=new Set(),difficulty=shuffle([0,0,1,1,2]);
+ return modes.map(mode=>{const pool=mode==='build'?SPELL_WORDS:READING_POOLS[difficulty.pop()];const target=pick(pool.filter(([e,w])=>!used.has(w)&&!emojis.has(e)));used.add(target[1]);emojis.add(target[0]);return target});
 }
 function makeQ(id,l,readingMode,target){
  if(id==='letters'){
@@ -94,7 +100,7 @@ function makeQ(id,l,readingMode,target){
    const [emoji,label]=(target||pick(SPELL_WORDS)),word=displayWord(label),letterPool=LETTERS;
    return {prompt:'Baue das Wort!',html:wordImage(emoji),word,emoji,built:'',correct:word[0],opts:choices(word[0],letterPool,3),letter:true,upperOnly:l===4,spoken:`Baue das Wort ${label}. Tippe die Buchstaben in der richtigen Reihenfolge an.`}
   }
-  const [emoji,label]=(target||pick(WORDS)),word=displayWord(label);const pool=WORDS.map(x=>displayWord(x[1])).filter(x=>x!==word).sort((a,b)=>Math.abs(a.length-word.length)-Math.abs(b.length-word.length)).slice(0,12);return {prompt:'Welches Wort passt zum Bild?',html:wordImage(emoji),correct:word,opts:choices(word,pool,3),wordChoice:true,spoken:'Schau dir das Bild an. Lies die Wörter. Welches Wort passt zum Bild?'}
+  const [emoji,label]=(target||pick(WORDS)),word=displayWord(label);const pool=readingAlternatives(label).map(displayWord);return {prompt:'Welches Wort passt zum Bild?',html:wordImage(emoji),correct:word,opts:choices(word,pool,3),wordChoice:true,spoken:'Schau dir das Bild an. Lies die Wörter. Welches Wort passt zum Bild?'}
  }
  if(id==='count')return makeCount(l);
  if(id==='math')return makeMath(l);
