@@ -133,3 +133,5 @@ footer span:first-child{visibility:hidden}
 
 /* v1.20.11 per-child reward visibility */
 .collection-grid.reward-collection.two-rewards{grid-template-columns:repeat(2,minmax(0,1fr))}.reward-settings{margin:14px 0;padding:12px 14px;border:1px solid #e0e8dc;border-radius:14px;background:#f8faf5}.reward-settings h4{margin:0 0 2px;font-size:15px}.reward-setting{font-size:14px;cursor:pointer}.reward-setting input[type=checkbox]{appearance:auto;width:22px;height:22px;flex-shrink:0;accent-color:#316d51;cursor:pointer}.reward-setting:has(input:disabled){opacity:.5;cursor:default}.reward-settings-note{font-size:12px;line-height:1.45;color:#637368;margin:9px 0 0}
+
+.level-pill.rich .level-medal{display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;min-width:3.1em;font-size:clamp(16px,4.5vw,24px)}.level-medal-count{font-size:clamp(14px,4vw,20px);font-weight:800;font-variant-numeric:tabular-nums;color:#79591b}
