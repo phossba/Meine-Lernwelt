@@ -20,7 +20,7 @@ Diese Datei beschreibt die dauerhaften Ziele, Entscheidungen und Arbeitsregeln. 
 - Versionsnummer muss die tatsächlich laufende Version anzeigen, auch nach Aktualisierung der installierten PWA.
 
 ## UX und Audio
-- Startseite mit acht farblich unterscheidbaren, schlichten plastischen Spielkacheln; kein überladener Hintergrund. Symbole und Layout bei Änderungen konsistent halten.
+- Startseite mit bis zu acht farblich unterscheidbaren, schlichten plastischen Spielkacheln; kein überladener Hintergrund. Symbole und Layout bei Änderungen konsistent halten.
 - Levelauswahl mit fünf Punkten (gefüllt entsprechend der Schwierigkeit), Sternwert und Medaille für abgeschlossene Stufen.
 - Zurück aus dem Spiel führt zur Levelauswahl, von dort zur Startseite. Vorleseknopf im Spiel bleibt gut erreichbar.
 - Tonschalter betrifft automatische Sprachansagen, nicht richtig/falsch-Feedback und nicht die manuelle Vorlesefunktion. Beim Einschalten nur kurzer Bestätigungston. Geräuschesafari spielt Zielgeräusche unabhängig von der Spracheinstellung automatisch ab.
@@ -56,6 +56,7 @@ Alle Spiele haben fünf Level. Normalerweise zehn Aufgaben pro Runde; Memory zä
 - Kumulativ: 100 Sterne entsprechen einem Diamanten, 1.000 einem Einhorn. Keine Umtauschabzüge; Diamanten/Einhörner werden aus Gesamtsternen berechnet.
 - Dezente weißgraue Belohnungsübersicht, klickbar zur Belohnungsseite. Fortschritt möglichst visuell statt zusätzlicher Zahlen; Sternensammlung als 10×10-Raster, Diamantensammlung und illustrierter Zauberweg mit sechs Stationen.
 - Goldmedaillen je Profil, Spiel und abgeschlossenem Level. Keine Rücksetzung von Medaillen bei Änderungen.
+- Spielefreigabe pro Profil im Elternbereich: Alle acht Spiele einzeln aktivierbar. Neue und bestehende Profile ohne gespeicherte Freigaben starten nur mit dem Buchstabendetektiv. Deaktivierte Spiele sind nicht spielbar und auf der Startseite ausgeblendet; auch eine leere Auswahl ist möglich. Fortschritte und Statistiken bleiben erhalten.
 - Elternbereich pro Profil: Tageszeitlimit (0/5/10/15/20/30 Minuten), Einhörner und Zauberweg separat ein-/ausblendbar; Zauberweg setzt sichtbare Einhörner voraus. Standardmäßig beide sichtbar. Umschalten ändert keine gespeicherten Sterne.
 - Statistik je Spiel und Level: abgeschlossene/gestartete Runden, tatsächlich gesammelte Sterne, Trefferquote. Versuche und Sterne sofort erfassen, auch bei Abbruch. Gesamtquoten nach Anzahl Versuche gewichten. Memory zählt Paarversuche, Wörterbauen einzelne Buchstaben, Ballons Klicks, Safari einzelne Bildantworten, Roboter L1/L2 direkte Schritte bzw. L3–5 ausgeführte Pläne (Implementierung bei Änderungen prüfen).
 
