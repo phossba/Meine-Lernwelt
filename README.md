@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.19
+# Meine Lernwelt v1.20.20
+
+- Levelauswahl: Neben der Medaille steht jetzt die Anzahl vollständig abgeschlossener Runden pro Spiel und Level. Vorhandene Statistik wird direkt verwendet; bei älteren Medaillen ohne Rundenzahl wird mindestens 1 angezeigt. Nicht abgeschlossene Levels bleiben ohne Medaille.
+
+## v1.20.19
 
 - Buchstabendetektiv: Level 1–3 verwenden zehn verschiedene Zielbuchstaben pro Runde, unabhängig von Groß-/Kleinschreibung. Level 4–5 verwenden zehn verschiedene Zielwörter über beide Aufgabenarten hinweg. Antwortalternativen und Buchstaben innerhalb von Wörtern dürfen sich wiederholen.
 
