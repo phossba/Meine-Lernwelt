@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.20.18
+# Meine Lernwelt v1.20.19
+
+- Buchstabendetektiv: Level 1–3 verwenden zehn verschiedene Zielbuchstaben pro Runde, unabhängig von Groß-/Kleinschreibung. Level 4–5 verwenden zehn verschiedene Zielwörter über beide Aufgabenarten hinweg. Antwortalternativen und Buchstaben innerhalb von Wörtern dürfen sich wiederholen.
+
+## v1.20.18
 
 - Elternbereich: Spiele pro Kinderprofil einzeln aktivieren oder deaktivieren. Bei neuen und bisherigen Profilen ohne gespeicherte Spieleauswahl ist zunächst nur der Buchstabendetektiv aktiv. Deaktivierte Spiele werden auf der Startseite ausgeblendet; Sterne, Medaillen und Statistiken bleiben erhalten.
 
