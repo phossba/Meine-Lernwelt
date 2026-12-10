@@ -32,7 +32,7 @@ Alle Spiele haben fünf Level. Normalerweise zehn Aufgaben pro Runde; Memory zä
 
 | Spiel (ID) | L1 | L2 | L3 | L4 | L5 |
 |---|---|---|---|---|---|
-| Buchstabendetektiv (letters) | Einzelbuchstaben Groß/Klein gemischt | zwei Buchstabenpaare je Aufgabe | Anfangsbuchstaben zu Bildern | Wörter bauen und lesen, nur Großbuchstaben | Wörter bauen und lesen, Groß-/Kleinschreibung |
+| Buchstabendetektiv (letters) | Einzelbuchstaben/Teams, Groß/Klein gemischt | zwei Einheiten je Aufgabe | Wortanfänge als Einzelbuchstaben/Teams | Wörter bauen und lesen mit Teams, nur Großbuchstaben | Wörter bauen und lesen mit Teams, normale Groß-/Kleinschreibung |
 | Zählmeister (count) | gruppiert 4–10 | gruppiert 8–14 | gruppiert 12–20 | Mengen 3–12 vergleichen | bis 10 ergänzen |
 | Rechenzwerge (math) | Plus mit Bildern ohne Zahlen | Plus mit Bildern | Plus/Minus mit Bildern | Plus/Minus ohne Bilder | fehlender zweiter Operand |
 | Memory (memory) | 4 Bildkarten | 6 Bildkarten | 8 Bildkarten | 12 Bildkarten | 16 Karten: Groß-/Kleinbuchstabenpaare |
@@ -42,7 +42,7 @@ Alle Spiele haben fünf Level. Normalerweise zehn Aufgaben pro Runde; Memory zä
 | Geräuschesafari (safari) | 1 Ton / 3 Bilder | 1 / 6 | 2 / 6 | 3 / 6 | 4 / 6 |
 
 ### Besondere Spielregeln
-- Buchstaben L1 und L3: zehn unterschiedliche Zielbuchstaben pro Runde; L2: 20 unterschiedliche Zielbuchstaben in zehn Zweieraufgaben (Groß-/Kleinschreibung zählt als derselbe Buchstabe). L4/L5: zehn unterschiedliche Zielwörter über beide Aufgabenarten hinweg; einzelne Buchstaben innerhalb von Wörtern und Antwortalternativen dürfen sich wiederholen.
+- Buchstaben L1 und L3: zehn unterschiedliche Ziele (Einzelbuchstaben/Teams) pro Runde; L2: 20 unterschiedliche Ziele in zehn Zweieraufgaben (Groß-/Kleinschreibung zählt als derselbe Buchstabe). L4/L5: zehn unterschiedliche Zielwörter über beide Aufgabenarten hinweg; einzelne Buchstaben innerhalb von Wörtern und Antwortalternativen dürfen sich wiederholen.
 - Buchstaben L4/L5: je fünf Aufgaben pro Runde in den Modi Wörterbauen und Lesen, gemischt. Groß-/Kleinschreibung entsprechend Level erhalten.
 - Zählen: übersichtliche gleichmäßige Gruppen, Vergleichssymbole groß und vertikal gruppiert; L5 Zehnerfeld plus passende Ergänzungsrechnung.
 - Rechnen: regulärer Ergebnisraum L1 bis 5, sonst bis 10; gezielte Verdopplungen bei 50 % der Additionsauswahl (L1 bis 2+2, sonst bis 6+6). Subtraktion nur 1–3 abziehen. L5 Lücke ausschließlich im zweiten Operanden.
@@ -52,7 +52,7 @@ Alle Spiele haben fünf Level. Normalerweise zehn Aufgaben pro Runde; Memory zä
 - Safari: 15 echte lokale Geräusche: Hund, Frosch, Glocke, Vogel, Feuerwerk, Katze, Trompete, Polizeisirene (deutsches Martinshorn), Kuh, Affe, Violine, tickende Uhr, Niesen, Toilettenspülung, Elefant. Pegel kindgerecht, Feuerwerk leiser, kurze Ausschnitte mit sanften Übergängen und Pausen. Quellen/Lizenzen in sounds/CREDITS.md dokumentieren.
 - Safari L1/L2: zehn unterschiedliche Zielgeräusche pro Runde. L2–5: zwischen unmittelbar aufeinanderfolgenden Aufgaben drei oder vier der sechs Auswahlbilder austauschen (50/50), übrige behalten, Positionen mischen. L3–5: keine unmittelbare Wiederholung eines Zielgeräuschs aus der vorherigen Aufgabe; innerhalb einer Sequenz unterschiedliche Geräusche, Reihenfolge beim Antworten beachten. Genügend zulässige Ziele garantieren. Manuelle Wiederholung möglich; Antworten erst nach Wiedergabe freigeben.
 
-## Wortschatzerweiterung: Buchstabendetektiv (v1.21.0)
+## Wortschatzerweiterung: Buchstabendetektiv (historischer Stand v1.21.0)
 
 Verbindlich abgestimmter Wortschatz: 145 Wörter (46 bisherige, 99 neue). Falter 🦋 und Traube 🍇 werden entfernt.
 
@@ -75,7 +75,7 @@ Verbindlich abgestimmter Wortschatz: 145 Wörter (46 bisherige, 99 neue). Falter
 - Keine Wiederholungen innerhalb eines Zehner-Sets: L1 zehn und L2 zwanzig unterschiedliche Zielbuchstaben; L3 zehn unterschiedliche Zielwörter, Ziel-Emojis und Anfangsbuchstaben; L4/L5 zehn unterschiedliche Zielwörter und Ziel-Emojis über Lesen und Wörterbauen hinweg. Einzelne Buchstaben innerhalb von Wörtern und Antwortalternativen dürfen sich wiederholen. Zwischen Runden sind Wiederholungen erlaubt.
 - Nicht gewählte neue Vorschläge: Qualle, Wurst, Hubschrauber, Tulpe, Blatt, Sofa, Stiefel, Besteck, Kamm, Flöte, Weihnachtsmann, CD, Yoga, Xylophon.
 
-## Weiterentwicklung: Buchstabendetektiv L1/L2 (implementiert in v1.22.0)
+## Weiterentwicklung: Buchstabendetektiv L1/L2 (historischer Stand v1.22.0)
 
 - L1 vereint die bisherigen L1/L2-Einzelaufgaben: pro Aufgabe ein Zielbuchstabe, Auswahl durch Antippen; zufälliger Wechsel zwischen Groß-zu-Klein und Klein-zu-Groß. Drei Antwortmöglichkeiten mit ähnlichen Buchstaben als Ablenkung, zehn Aufgaben mit zehn unterschiedlichen Zielbuchstaben aus A–Z, je ein Stern (maximal zehn pro Runde).
 - L2: zehn Zweieraufgaben mit jeweils zwei unterschiedlichen Buchstabenpaaren, insgesamt 20 Zuordnungen und 20 unterschiedliche Zielbuchstaben pro Runde. Groß-/Kleinschreibung zählt als derselbe Buchstabe. Pro Aufgabe zufällig Groß-zu-Klein oder Klein-zu-Groß; beide Zielbuchstaben haben dabei dieselbe Groß-/Kleinschreibung. Positionen der Auswahlbuchstaben zufällig mischen.
@@ -86,15 +86,15 @@ Verbindlich abgestimmter Wortschatz: 145 Wörter (46 bisherige, 99 neue). Falter
 - L3–5 einschließlich Wortschatz, Differenzierung und Wiederholungsregeln unverändert lassen. Bestehende Profile, Sterne, Medaillen und Statistikdaten erhalten; Trefferstatistik erfasst einzelne tatsächlich versuchte Zuordnungen.
 - Die Regeln ersetzen seit v1.22.0 die bisherigen L1/L2-Regeln.
 
-## Geplante Erweiterung: Buchstabenteams in L1–L5 (10.12.2026, beschlossen, noch nicht implementiert)
+## Erweiterung: Buchstabenteams in L1–L5 (implementiert in v1.23.0)
 
-Ziel: Kinder lernen häufige Buchstabenkombinationen als zusammengehörige Einheiten kennen und nutzen diese beim Übergang vom Buchstabenlernen zum Lesen. Integration in den bestehenden Buchstabendetektiv, kein zusätzliches Spiel. Diese Planung ergänzt bzw. ersetzt bei der Umsetzung die betreffenden Regeln der bisherigen Versionen v1.21.0 und v1.22.0; die dort beschriebenen Regeln bleiben bis zur Implementierung der Ist-Stand.
+Ziel: Kinder lernen häufige Buchstabenkombinationen als zusammengehörige Einheiten kennen und nutzen diese beim Übergang vom Buchstabenlernen zum Lesen. Integration in den bestehenden Buchstabendetektiv, kein zusätzliches Spiel. Diese Regeln ergänzen bzw. ersetzen seit v1.23.0 die betreffenden historischen Regeln der Versionen v1.21.0 und v1.22.0.
 
 ### Gemeinsame Regeln und Wortschatz
 - Genau zwölf Buchstabenteams: Qu/qu, Sch/sch, Ch/ch, Ei/ei, Au/au, Eu/eu, Äu/äu, Ie/ie, Sp/sp, St/st, Pf/pf, Ck/ck. Ck ersetzt den zunächst vorgeschlagenen Kandidaten Ng. Ng, Tz und Ai sind nicht Bestandteil dieser Erweiterung.
 - L1–L3: die großgeschriebene Form eines Teams hat nur den ersten Buchstaben groß (Sch, nicht SCH); klein vollständig kleingeschrieben. L4 verwendet weiterhin reine Großschreibung, L5 normale deutsche Groß-/Kleinschreibung.
 - Q in den Buchstabenaufgaben des Buchstabendetektivs ausschließlich als Qu/qu vermitteln, nicht als isoliertes Ziel oder falsche Antwort. Andere Spiele nicht ändern. Alle zwölf Teams sind ohne Freischaltreihenfolge verfügbar, soweit die jeweilige Aufgabenart sie sinnvoll unterstützt.
-- Den bestehenden Wortschatz von 145 Wörtern um genau drei Wort-Emoji-Paare erweitern: 🪼 Qualle, 🕷️ Spinne, 🐴 Pferd. Damit insgesamt 148 Wörter. Qualle ist trotz früherer Abwahl jetzt ausdrücklich genehmigt. Keine neuen Umlautwörter aufnehmen: insbesondere Bäume und Häuser nicht ergänzen. Die bisherige Wortliste bleibt ansonsten erhalten (bestehende Umlautwörter im Lesepool nicht eigenmächtig entfernen). Äu bleibt als vereinbartes Team für L1/L2 erhalten; ohne geeignetes Wort im Bestand keine erzwungenen Äu-Aufgaben in L3–5.
+- Den bestehenden Wortschatz von 145 Wörtern um genau drei Wort-Emoji-Paare erweitern: 🪼 Qualle, 🕷️ Spinne, 🐴 Pferd. Damit insgesamt 148 Wörter. Qualle ist trotz früherer Abwahl jetzt ausdrücklich genehmigt. Qualle, Spinne und Pferd sind im Lesepool als mittelschwer eingeordnet. Keine neuen Umlautwörter aufnehmen: insbesondere Bäume und Häuser nicht ergänzen. Die bisherige Wortliste bleibt ansonsten erhalten (bestehende Umlautwörter im Lesepool nicht eigenmächtig entfernen). Äu bleibt als vereinbartes Team für L1/L2 erhalten; ohne geeignetes Wort im Bestand keine erzwungenen Äu-Aufgaben in L3–5.
 - Zielwiederholungen innerhalb einer Zehnerrunde ausschließen; Groß-/Kleinschreibung zählt als dieselbe Einheit. Einzelbuchstabe und Team (z. B. S und Sch) sind unterschiedliche Ziele und dürfen in verschiedenen Aufgaben derselben Runde vorkommen. Zwischen Runden sind Wiederholungen erlaubt.
 - Bestehende Navigation, Audio-/Feedback-Regeln, Belohnungen, frei wählbare Levels, Profile, Medaillen und Statistikdaten erhalten.
 
@@ -123,14 +123,14 @@ Ziel: Kinder lernen häufige Buchstabenkombinationen als zusammengehörige Einhe
 - Je zehn Aufgaben pro Runde, fünf Wörterbauen und fünf Lesen, zufällig gemischt. Keine Wiederholung von Zielwort oder Ziel-Emoji über beide Modi hinweg. L4 ausschließlich Großbuchstaben (SCHAF), L5 normale Groß-/Kleinschreibung (Schaf).
 - Wörterbauen: genau drei Wörter ohne Teams und zwei Wörter mit mindestens einem Team, zufällig gemischt. Pädagogische Vorauswahl beibehalten; zukünftig maximal fünf Spielsteine statt fünf Buchstaben (weiterhin mindestens zwei Spielsteine). Bestehenden Ausschluss von Umlauten und ß im Bauwortpool beibehalten; zuvor aufgrund von Mehrbuchstabenteams ausgeschlossene Wörter wie Fisch, Fuchs, Biene und Buch auf Eignung neu prüfen bzw. mit Teamsteinen freigeben. Längere geeignete Wörter wie Qualle und Spinne sind dank der Zerlegung zulässig.
 - Buchstabenteams innerhalb eines geeigneten Worts grundsätzlich als untrennbare Spielsteine behandeln, sofern die Kombination tatsächlich eine zusammengehörige Einheit bildet. Beispiele: Sch + a + f, M + au + s, B + ie + n + e, F + i + sch, S + o + ck + e, F + eu + e + r, A + pf + e + l, Sp + i + n + n + e, Pf + e + r + d, Qu + a + l + l + e. Groß-/Kleinschreibung entsprechend der Position im Wort und dem Level.
-- Zerlegung sprachlich prüfen: Sch hat Vorrang vor Ch; keine blind zusammengefassten Kombinationen über ungeeignete Wort-/Silben- bzw. Morphemgrenzen. Sp/St insbesondere auf ihre passende Verwendung prüfen. Für den festen Wortpool geeignete Zerlegungen sicherstellen.
+- Zerlegung sprachlich prüfen: Sch hat Vorrang vor Ch; keine blind zusammengefassten Kombinationen über ungeeignete Wort-/Silben- bzw. Morphemgrenzen. Sp/St insbesondere auf ihre passende Verwendung prüfen. Für den festen Wortpool sind die Teamzerlegungen explizit in TEAM_SEGMENTS hinterlegt; Fuchs (chs = /ks/) bleibt aus dem Baupool ausgeschlossen und wird beim Lesen nicht als ch-Team markiert, st in Zahnbürste bleibt ebenfalls getrennt. Fisch, Biene und Buch sind wieder zugelassen. Einzelwort Ei hat nur einen Spielstein und ist deshalb nur im Lesepool/L3.
 - Beim Bauen sequenziell den nächsten Spielstein auswählen, wie bisher mit drei Antwortmöglichkeiten. Bei gesuchtem Team ausschließlich andere Teams als Ablenkungen, bei gesuchtem Einzelbuchstaben ausschließlich Einzelbuchstaben. Spielsteine und Platzhalter müssen auch auf kleinen Mobilgeräten genug Breite für Mehrbuchstabenteams bieten. Statistik erfasst Auswahlversuche je Spielstein; Sterne erst nach vollständiger Aufgabe.
 - Lesen: bisherige Schwierigkeitsverteilung beibehalten (zwei leichte, zwei mittlere, eine anspruchsvolle Aufgabe pro Runde); keine feste Teamquote. Alle 148 Wörter grundsätzlich im Lesepool, neue Wörter sinnvoll in readingDifficulty einordnen, eindeutige Lesealternativen wie bisher sicherstellen.
 - Dezente, einheitliche hellblaue Hervorhebung aller Teams: beim Wörterbauen leichter hellblauer Hintergrund der Teamsteine, beim Lesen ausschließlich die Buchstaben des Teams in einer zurückhaltenden hellblauen Schriftfarbe. Keine verschiedenen Farben pro Team; gute Lesbarkeit und Kontrast zum Hintergrund sicherstellen (hell, aber nicht blass/unlesbar). L1–L3 ohne Teamfarben.
 - Elternbereich pro Profil: Einstellung „Buchstabenteams farblich hervorheben“, standardmäßig aktiviert; deaktiviert keine farbliche Hervorhebung, Teamsteine bleiben beim Bauen trotzdem untrennbar. Bestehende Profile ohne gespeicherten Wert erhalten den Standard.
 - Vier bzw. fünf Sterne pro vollständiger Aufgabe, maximal 40 bzw. 50 Sterne pro Runde. Bestehende Statistiken und Fortschritte erhalten.
 
-### Abnahme bei späterer Implementierung
+### Abnahme und Implementierungsdetails
 - Die exakten Aufgabenquoten, eindeutigen Ziele, Präfixfreiheit aller L3-Optionen, Wortzerlegungen, vollständigen Wörter-/Emoji-Pool und Lösbarkeit der gemischten Zehnerrunden prüfen.
 - L2-Touchbedienung und L4/L5-Mehrbuchstabensteine auf kleinen Displays, Farbschalter in beiden Modi sowie Statistik und bestehende Profile prüfen. Version, Service Worker und README bei funktionalem Release synchron aktualisieren; danach diesen Abschnitt als implementiert kennzeichnen.
 
@@ -140,8 +140,9 @@ Ziel: Kinder lernen häufige Buchstabenkombinationen als zusammengehörige Einhe
 - Dezente weißgraue Belohnungsübersicht, klickbar zur Belohnungsseite. Fortschritt möglichst visuell statt zusätzlicher Zahlen; Sternensammlung als 10×10-Raster, Diamantensammlung und illustrierter Zauberweg mit sechs Stationen.
 - Goldmedaillen je Profil, Spiel und abgeschlossenem Level. Neben der Medaille steht die Anzahl vollständig abgeschlossener Runden aus der vorhandenen Levelstatistik; alte Medaillen ohne erfasste Rundenzahl zeigen mindestens 1. Keine Rücksetzung von Medaillen bei Änderungen.
 - Spielefreigabe pro Profil im Elternbereich: Alle acht Spiele einzeln aktivierbar. Neue und bestehende Profile ohne gespeicherte Freigaben starten nur mit dem Buchstabendetektiv. Deaktivierte Spiele sind nicht spielbar und auf der Startseite ausgeblendet; auch eine leere Auswahl ist möglich. Fortschritte und Statistiken bleiben erhalten.
+- Elternbereich pro Profil: Buchstabenteam-Markierung (L4/L5) standardmäßig aktiv, separat abschaltbar; keine Änderung der Zerlegung beim Abschalten.
 - Elternbereich pro Profil: Tageszeitlimit (0/5/10/15/20/30 Minuten), Einhörner und Zauberweg separat ein-/ausblendbar; Zauberweg setzt sichtbare Einhörner voraus. Standardmäßig beide sichtbar. Umschalten ändert keine gespeicherten Sterne.
-- Elternstatistik je Spiel und Level: abgeschlossene/gestartete Runden sowie richtige Antworten als Anzahl und Trefferquote in einer gemeinsamen Tabelle. Keine separate Sternetabelle; Sternedaten bleiben intern erhalten. Versuche und Sterne sofort erfassen, auch bei Abbruch. Gesamtquoten nach Anzahl Versuche gewichten. Memory zählt Paarversuche, Wörterbauen einzelne Buchstaben, Ballons Klicks, Safari einzelne Bildantworten, Roboter L1/L2 direkte Schritte bzw. L3–5 ausgeführte Pläne (Implementierung bei Änderungen prüfen).
+- Elternstatistik je Spiel und Level: abgeschlossene/gestartete Runden sowie richtige Antworten als Anzahl und Trefferquote in einer gemeinsamen Tabelle. Keine separate Sternetabelle; Sternedaten bleiben intern erhalten. Versuche und Sterne sofort erfassen, auch bei Abbruch. Gesamtquoten nach Anzahl Versuche gewichten. Memory zählt Paarversuche, Wörterbauen einzelne Spielsteine (Einzelbuchstaben oder Teams), Ballons Klicks, Safari einzelne Bildantworten, Roboter L1/L2 direkte Schritte bzw. L3–5 ausgeführte Pläne (Implementierung bei Änderungen prüfen).
 
 ## Arbeitsweise für neue Chats
 1. Diese Datei, die aktuelle README.md und betroffene Quelldateien auf main lesen; nicht von alten ZIP-Dateien oder Chat-Ausschnitten ausgehen.
