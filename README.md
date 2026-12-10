@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.23.3
+# Meine Lernwelt v1.23.4
+
+- Großes I optisch an die übrigen Buchstaben angeglichen: kräftigerer senkrechter Strich, kürzere und etwas dünnere Querbalken. Einheitlich in allen Buchstabenaufgaben, unveränderte Höhe und Grundlinie.
+
+## v1.23.3
 
 - Großes I in sämtlichen Buchstabenaufgaben (Buchstabendetektiv, Buchstaben-Memory und Luftballonjagd) mit kurzen Querbalken oben und unten dargestellt, auch in Wort-/Teamsteinen, Leseantworten und Drag-Vorschau. Kleinbuchstabe l bleibt unverändert. Rein visuelle Änderung ohne Einfluss auf Spielregeln oder gespeicherte Daten.
 
