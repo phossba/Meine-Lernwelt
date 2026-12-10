@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.23.5
+# Meine Lernwelt v1.23.6
+
+- Kleines l nach Android-Sichtkontrolle optisch an das kleine t und die übrigen Buchstaben angeglichen: kräftigerer Stamm und Fuß, kürzerer, abgerundeter Haken nach rechts, unveränderte Oberlänge und Grundlinie. Gilt zentral in allen Buchstabenanzeigen, ohne Änderung an Spielregeln oder gespeicherten Daten.
+
+## v1.23.5
 
 - Großes I wieder in normaler Schrift; stattdessen kleines l mit dezentem, abgerundetem Fuß nach rechts in allen relevanten Buchstabenanzeigen. Gilt auch für Wörter, Doppelbuchstaben und Ziehvorschau, unabhängig vom Team-Farbschalter. Rein visuelle Änderung; Spielstände und Regeln bleiben unverändert.
 
