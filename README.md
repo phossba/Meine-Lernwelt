@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.23.6
+# Meine Lernwelt v1.23.7
+
+- Zauberweg bei neu angelegten und vollständig zurückgesetzten Profilen standardmäßig ausgeblendet. Einhörner bleiben standardmäßig sichtbar; bestehende Profile und gespeicherte Einstellungen bleiben unverändert.
+
+## v1.23.6
 
 - Kleines l nach Android-Sichtkontrolle optisch an das kleine t und die übrigen Buchstaben angeglichen: kräftigerer Stamm und Fuß, kürzerer, abgerundeter Haken nach rechts, unveränderte Oberlänge und Grundlinie. Gilt zentral in allen Buchstabenanzeigen, ohne Änderung an Spielregeln oder gespeicherten Daten.
 

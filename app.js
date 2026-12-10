@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION='1.23.6';
+const APP_VERSION='1.23.7';
 function showAppVersion(){let el=document.getElementById('app-version');if(!el){el=document.createElement('span');el.id='app-version';el.className='app-version';document.querySelector('header .homebrand').append(el)}el.textContent='v'+APP_VERSION;el.setAttribute('aria-label','Version '+APP_VERSION);const footer=document.querySelector('footer');if(footer){const old=footer.lastElementChild;if(old&&old.tagName==='SPAN')old.remove()}}
 
 const $=s=>document.querySelector(s), app=$('#app');
@@ -9,7 +9,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 // Keep the real lowercase Latin l in the text; give it a gently curved foot.
 const letterHTML=value=>String(value).split('l').map(esc).join('<span class="schoolbook-l">l</span>');
 const cleanName=s=>typeof s==='string'?s.trim().slice(0,30):'';
-const defaultProfile=(name,icon)=>({name,icon,stars:0,stats:{},limit:0,days:{},showUnicorns:true,showMagicWay:true,highlightTeams:true,enabledGames:['letters']});
+const defaultProfile=(name,icon)=>({name,icon,stars:0,stats:{},limit:0,days:{},showUnicorns:true,showMagicWay:false,highlightTeams:true,enabledGames:['letters']});
 const fresh=()=>({active:0,sound:true,voiceURI:"",profiles:[]});
 let storageOK=true;function load(){try{const raw=localStorage.getItem(STORAGE);if(!raw)return fresh();const x=JSON.parse(raw);if(!x||!Array.isArray(x.profiles))return fresh();const d=fresh();d.sound=x.sound!==false;d.voiceURI=typeof x.voiceURI==='string'?x.voiceURI:'';d.profiles=x.profiles.filter(a=>a&&typeof a==='object').map((a,i)=>{const p=defaultProfile(cleanName(a.name)||`Kind ${i+1}`,ICONS.includes(a.icon)?a.icon:ICONS[i%ICONS.length]);return {...p,stars:Number.isFinite(a.stars)?Math.max(0,Math.floor(a.stars)):0,stats:a.stats||{},limit:[0,5,10,15,20,30].includes(a.limit)?a.limit:0,days:a.days||{},enabledGames:Array.isArray(a.enabledGames)?GAMES.filter(g=>a.enabledGames.includes(g.id)).map(g=>g.id):['letters'],highlightTeams:a.highlightTeams!==false,showUnicorns:a.showUnicorns!==false,showMagicWay:a.showUnicorns!==false&&a.showMagicWay!==false}});d.active=Number.isInteger(x.active)&&x.active>=0&&x.active<d.profiles.length?x.active:0;return d}catch(e){storageOK=false;return fresh()}}
 let data=load(), view='home', game=null, cleanups=[], utterance=null, installPrompt=null, gate=null;
