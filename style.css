@@ -149,3 +149,8 @@ footer span:first-child{visibility:hidden}
 .choice.team-tile:not(.wrong):not(.correct){background:#dceeff;border-color:#accbe3;box-shadow:0 5px 0 #b8d5e9}
 .word-slot.team-tile{background:#dceeff;border-color:#accbe3}
 .reading-team{color:#326f9b}
+
+/* Uppercase Latin I: short horizontal bars, distinct from lowercase l.
+   The original I remains selectable and accessible; only its drawn glyph changes. */
+.schoolbook-i{display:inline-block;position:relative;width:.43em;height:.72em;vertical-align:baseline;line-height:1;text-align:center;color:inherit;background:linear-gradient(currentColor,currentColor) center top/100% .075em no-repeat,linear-gradient(currentColor,currentColor) center bottom/100% .075em no-repeat,linear-gradient(currentColor,currentColor) center center/.085em 100% no-repeat;-webkit-text-fill-color:transparent;white-space:nowrap;overflow:hidden}
+@media(forced-colors:active){.schoolbook-i{forced-color-adjust:none;color:CanvasText}}
