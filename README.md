@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.23.2
+# Meine Lernwelt v1.23.3
+
+- Großes I in sämtlichen Buchstabenaufgaben (Buchstabendetektiv, Buchstaben-Memory und Luftballonjagd) mit kurzen Querbalken oben und unten dargestellt, auch in Wort-/Teamsteinen, Leseantworten und Drag-Vorschau. Kleinbuchstabe l bleibt unverändert. Rein visuelle Änderung ohne Einfluss auf Spielregeln oder gespeicherte Daten.
+
+## v1.23.2
 
 - Buchstabendetektiv: Äu/äu entfällt wie Ie/ie in L1/L2 als Ziel und Antwortalternative. Zehn verbleibende Buchstabenteams; Aufgabenquoten, L3–L5, Wortschatz und Spielstände unverändert.
 
