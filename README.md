@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.21.1
+# Meine Lernwelt v1.22.0
+
+- Buchstabendetektiv L1: gemischte Groß-/Klein-Zuordnung, zehn unterschiedliche Buchstaben aus A–Z, drei Antwortmöglichkeiten. L2: zehn Zweieraufgaben mit 20 unterschiedlichen Zielbuchstaben, freie Zuordnung durch Antippen oder Ziehen, zwei Sterne erst nach beiden richtigen Paaren. Einzelne Zuordnungsversuche zählen in der Trefferstatistik; Loslassen außerhalb eines freien Zielfeldes zählt nicht. L3–5 unverändert.
+
+## v1.21.1
 
 - Elternstatistik: Tabelle der gesammelten Sterne pro Spiel/Level entfernt. Richtige Antworten werden als absolute Anzahl und Trefferquote gemeinsam angezeigt (z. B. 9 / 90 %), inklusive gewichteter Summen. Vorhandene Antwortstatistik und Sternedaten bleiben unverändert gespeichert.
 
