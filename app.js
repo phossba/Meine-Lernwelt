@@ -1,5 +1,5 @@
 'use strict';
-const APP_VERSION='1.23.1';
+const APP_VERSION='1.23.2';
 function showAppVersion(){let el=document.getElementById('app-version');if(!el){el=document.createElement('span');el.id='app-version';el.className='app-version';document.querySelector('header .homebrand').append(el)}el.textContent='v'+APP_VERSION;el.setAttribute('aria-label','Version '+APP_VERSION);const footer=document.querySelector('footer');if(footer){const old=footer.lastElementChild;if(old&&old.tagName==='SPAN')old.remove()}}
 
 const $=s=>document.querySelector(s), app=$('#app');
@@ -58,7 +58,7 @@ const WORDS=[["🐱","Katze"],["🐶","Hund"],["🐭","Maus"],["🐟","Fisch"],[
 // Only the letter detective uses this alphabet; other games retain LETTERS.
 const SINGLE_LETTERS=LETTERS.filter(x=>x!=='Q');
 const LETTER_TEAMS=['Qu','Sch','Ch','Ei','Au','Eu','Äu','Ie','Sp','St','Pf','Ck'];
-const CASE_TEAMS=LETTER_TEAMS.filter(t=>t!=='Ie');
+const CASE_TEAMS=LETTER_TEAMS.filter(t=>t!=='Ie'&&t!=='Äu');
 const DOUBLE_TEAMS=['Bb','Dd','Ff','Ll','Mm','Nn','Pp','Ss','Tt','Zz'];
 const WORD_TEAMS=[...LETTER_TEAMS,...DOUBLE_TEAMS];
 const START_TEAMS=['Qu','Sch','Ei','Au','Eu','Sp','St','Pf'];
