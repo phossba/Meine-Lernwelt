@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.22.0
+# Meine Lernwelt v1.23.0
+
+- Buchstabendetektiv: zwölf Buchstabenteams in allen fünf Levels integriert. L1: 7 Einzelbuchstaben/3 Teams; L2: 14/6 in 5 reinen Einzel-, 4 gemischten und 1 reinen Teamaufgabe; jeweils exakt fünf Aufgaben pro Groß-/Klein-Richtung. L3: 7 Einzelanfänge/3 Team-Anfänge, präfixfreie Antwortmöglichkeiten. L4–5: fünf Bauaufgaben (3 ohne/2 mit Teams) und fünf Leseaufgaben (2 leicht/2 mittel/1 anspruchsvoll), Teams als untrennbare Spielsteine, dezente profilweise abschaltbare blaue Markierung. Wortschatz: 148 Wörter (+ Qualle, Spinne, Pferd). Isoliertes Q entfällt nur im Buchstabendetektiv. Bestehende Daten und andere Spiele unverändert.
+
+## v1.22.0
 
 - Buchstabendetektiv L1: gemischte Groß-/Klein-Zuordnung, zehn unterschiedliche Buchstaben aus A–Z, drei Antwortmöglichkeiten. L2: zehn Zweieraufgaben mit 20 unterschiedlichen Zielbuchstaben, freie Zuordnung durch Antippen oder Ziehen, zwei Sterne erst nach beiden richtigen Paaren. Einzelne Zuordnungsversuche zählen in der Trefferstatistik; Loslassen außerhalb eines freien Zielfeldes zählt nicht. L3–5 unverändert.
 
