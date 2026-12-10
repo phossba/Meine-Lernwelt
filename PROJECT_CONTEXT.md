@@ -86,6 +86,54 @@ Verbindlich abgestimmter Wortschatz: 145 Wörter (46 bisherige, 99 neue). Falter
 - L3–5 einschließlich Wortschatz, Differenzierung und Wiederholungsregeln unverändert lassen. Bestehende Profile, Sterne, Medaillen und Statistikdaten erhalten; Trefferstatistik erfasst einzelne tatsächlich versuchte Zuordnungen.
 - Die Regeln ersetzen seit v1.22.0 die bisherigen L1/L2-Regeln.
 
+## Geplante Erweiterung: Buchstabenteams in L1–L5 (10.12.2026, beschlossen, noch nicht implementiert)
+
+Ziel: Kinder lernen häufige Buchstabenkombinationen als zusammengehörige Einheiten kennen und nutzen diese beim Übergang vom Buchstabenlernen zum Lesen. Integration in den bestehenden Buchstabendetektiv, kein zusätzliches Spiel. Diese Planung ergänzt bzw. ersetzt bei der Umsetzung die betreffenden Regeln der bisherigen Versionen v1.21.0 und v1.22.0; die dort beschriebenen Regeln bleiben bis zur Implementierung der Ist-Stand.
+
+### Gemeinsame Regeln und Wortschatz
+- Genau zwölf Buchstabenteams: Qu/qu, Sch/sch, Ch/ch, Ei/ei, Au/au, Eu/eu, Äu/äu, Ie/ie, Sp/sp, St/st, Pf/pf, Ck/ck. Ck ersetzt den zunächst vorgeschlagenen Kandidaten Ng. Ng, Tz und Ai sind nicht Bestandteil dieser Erweiterung.
+- L1–L3: die großgeschriebene Form eines Teams hat nur den ersten Buchstaben groß (Sch, nicht SCH); klein vollständig kleingeschrieben. L4 verwendet weiterhin reine Großschreibung, L5 normale deutsche Groß-/Kleinschreibung.
+- Q in den Buchstabenaufgaben des Buchstabendetektivs ausschließlich als Qu/qu vermitteln, nicht als isoliertes Ziel oder falsche Antwort. Andere Spiele nicht ändern. Alle zwölf Teams sind ohne Freischaltreihenfolge verfügbar, soweit die jeweilige Aufgabenart sie sinnvoll unterstützt.
+- Den bestehenden Wortschatz von 145 Wörtern um genau drei Wort-Emoji-Paare erweitern: 🪼 Qualle, 🕷️ Spinne, 🐴 Pferd. Damit insgesamt 148 Wörter. Qualle ist trotz früherer Abwahl jetzt ausdrücklich genehmigt. Keine neuen Umlautwörter aufnehmen: insbesondere Bäume und Häuser nicht ergänzen. Die bisherige Wortliste bleibt ansonsten erhalten (bestehende Umlautwörter im Lesepool nicht eigenmächtig entfernen). Äu bleibt als vereinbartes Team für L1/L2 erhalten; ohne geeignetes Wort im Bestand keine erzwungenen Äu-Aufgaben in L3–5.
+- Zielwiederholungen innerhalb einer Zehnerrunde ausschließen; Groß-/Kleinschreibung zählt als dieselbe Einheit. Einzelbuchstabe und Team (z. B. S und Sch) sind unterschiedliche Ziele und dürfen in verschiedenen Aufgaben derselben Runde vorkommen. Zwischen Runden sind Wiederholungen erlaubt.
+- Bestehende Navigation, Audio-/Feedback-Regeln, Belohnungen, frei wählbare Levels, Profile, Medaillen und Statistikdaten erhalten.
+
+### L1 – Einzelzuordnung
+- Zehn Aufgaben: genau sieben Einzelbuchstaben und drei unterschiedliche Buchstabenteams (70:30), zufällig gemischt. Zehn unterschiedliche Ziele; drei Antwortmöglichkeiten je Aufgabe.
+- Je Aufgabe ausschließlich Antworten derselben Kategorie: drei Einzelbuchstaben oder drei Buchstabenteams. Keine isolierten Q/q als Antwort. Ähnliche Zeichen bzw. Teams können als Ablenkungen dienen.
+- Groß-zu-Klein und Klein-zu-Groß im Verhältnis 50:50, zufällig verteilt. Teams z. B. Sch ↔ sch, Ck ↔ ck. Antippen wie bisher, keine besondere farbige Teammarkierung.
+- Ein Stern pro richtiger Aufgabe, zehn Sterne pro vollständiger Runde.
+
+### L2 – Zweierzuordnung
+- Zehn Zweieraufgaben, insgesamt 20 unterschiedliche Ziele (14 Einzelbuchstaben und sechs Teams, 70:30). Genau fünf Aufgaben mit zwei Einzelbuchstaben, vier mit einem Einzelbuchstaben und einem Team, eine mit zwei Teams; Reihenfolge und Positionen zufällig mischen.
+- Beide Ziele innerhalb einer Aufgabe haben dieselbe Groß-/Kleinschreibungsrichtung; Groß-zu-Klein und Klein-zu-Groß 50:50. Teamformen wie in L1.
+- Bestehende Zweieroberfläche: zwei Zielkarten und zwei Auswahlsteine; Zuordnung in beliebiger Reihenfolge durch Antippen (Ziel, dann Auswahl) oder Drag-and-drop (Auswahl zum Ziel). Beide Bedienweisen ohne Umschalten kombinierbar.
+- Richtige Zuordnung bleibt sichtbar, verwendeter Stein nicht erneut verfügbar; falsche Zuordnung mit freundlichem Feedback, falsch gezogene Steine zurücksetzen. Loslassen außerhalb eines Zielfelds ist kein Fehler. Keine besondere farbige Teammarkierung.
+- Zwei Sterne erst nach beiden richtigen Zuordnungen; zehn Aufgaben bzw. 20 Sterne pro voller Runde. Statistik zählt einzelne tatsächliche Zuordnungsversuche.
+
+### L3 – Wortanfänge erkennen
+- Zehn Aufgaben mit genau sieben Einzelbuchstaben-Zielen und drei Team-Zielen (70:30), zufällig gemischt. Zehn unterschiedliche Zielwörter, Ziel-Emojis und Anfangseinheiten.
+- Acht geeignete Wortanfangsteams: Qu (Qualle), Sch (Schaf), Ei (Eis), Au (Auto), Eu (Eule), Sp (Spinne), St (Stern), Pf (Pferd). Ch, Äu, Ie und Ck vorerst nicht als Wortanfangsziel verwenden.
+- Bisher ausgeschlossene Wortanfänge mit geeigneten Teams wieder freigeben, jeweils das ganze Team als korrekte Anfangseinheit (Schaf → Sch, nicht S). Geeignete Einzelbuchstaben-Ziele aus dem bestehenden Pool beibehalten; keine erzwungenen Beispiele für seltene Anfangsbuchstaben.
+- Drei Antwortmöglichkeiten; Einzelbuchstaben und Teams dürfen gemischt sein, jedoch niemals zwei Optionen, von denen eine der vollständige Präfix der anderen ist (Groß-/Kleinschreibung ignorieren). Dies gilt für alle Optionen paarweise, nicht nur für die richtige Antwort: z. B. niemals S mit Sch/Sp/St, A mit Au, E mit Ei/Eu, P mit Pf, C mit Ch/Ck, I mit Ie oder Ä mit Äu. Sch und St sind hingegen gleichzeitig zulässig. Keine isolierten Q/q.
+- Beispiel Schaf: Pf / Sch / St zulässig; S / Sch / St unzulässig. Beispiel Auto: Ei / Eu / Au zulässig; A / Ei / Au unzulässig. S und Sch können in getrennten Aufgaben derselben Runde vorkommen.
+- Bild und gesprochener Wortanfang-Auftrag wie bisher, keine besondere farbige Teammarkierung. Schreibweise A, Sch, Ei usw.; drei Sterne pro richtiger Aufgabe, 30 pro voller Runde.
+
+### L4/L5 – Wörterbauen und Lesen
+- Je zehn Aufgaben pro Runde, fünf Wörterbauen und fünf Lesen, zufällig gemischt. Keine Wiederholung von Zielwort oder Ziel-Emoji über beide Modi hinweg. L4 ausschließlich Großbuchstaben (SCHAF), L5 normale Groß-/Kleinschreibung (Schaf).
+- Wörterbauen: genau drei Wörter ohne Teams und zwei Wörter mit mindestens einem Team, zufällig gemischt. Pädagogische Vorauswahl beibehalten; zukünftig maximal fünf Spielsteine statt fünf Buchstaben (weiterhin mindestens zwei Spielsteine). Bestehenden Ausschluss von Umlauten und ß im Bauwortpool beibehalten; zuvor aufgrund von Mehrbuchstabenteams ausgeschlossene Wörter wie Fisch, Fuchs, Biene und Buch auf Eignung neu prüfen bzw. mit Teamsteinen freigeben. Längere geeignete Wörter wie Qualle und Spinne sind dank der Zerlegung zulässig.
+- Buchstabenteams innerhalb eines geeigneten Worts grundsätzlich als untrennbare Spielsteine behandeln, sofern die Kombination tatsächlich eine zusammengehörige Einheit bildet. Beispiele: Sch + a + f, M + au + s, B + ie + n + e, F + i + sch, S + o + ck + e, F + eu + e + r, A + pf + e + l, Sp + i + n + n + e, Pf + e + r + d, Qu + a + l + l + e. Groß-/Kleinschreibung entsprechend der Position im Wort und dem Level.
+- Zerlegung sprachlich prüfen: Sch hat Vorrang vor Ch; keine blind zusammengefassten Kombinationen über ungeeignete Wort-/Silben- bzw. Morphemgrenzen. Sp/St insbesondere auf ihre passende Verwendung prüfen. Für den festen Wortpool geeignete Zerlegungen sicherstellen.
+- Beim Bauen sequenziell den nächsten Spielstein auswählen, wie bisher mit drei Antwortmöglichkeiten. Bei gesuchtem Team ausschließlich andere Teams als Ablenkungen, bei gesuchtem Einzelbuchstaben ausschließlich Einzelbuchstaben. Spielsteine und Platzhalter müssen auch auf kleinen Mobilgeräten genug Breite für Mehrbuchstabenteams bieten. Statistik erfasst Auswahlversuche je Spielstein; Sterne erst nach vollständiger Aufgabe.
+- Lesen: bisherige Schwierigkeitsverteilung beibehalten (zwei leichte, zwei mittlere, eine anspruchsvolle Aufgabe pro Runde); keine feste Teamquote. Alle 148 Wörter grundsätzlich im Lesepool, neue Wörter sinnvoll in readingDifficulty einordnen, eindeutige Lesealternativen wie bisher sicherstellen.
+- Dezente, einheitliche hellblaue Hervorhebung aller Teams: beim Wörterbauen leichter hellblauer Hintergrund der Teamsteine, beim Lesen ausschließlich die Buchstaben des Teams in einer zurückhaltenden hellblauen Schriftfarbe. Keine verschiedenen Farben pro Team; gute Lesbarkeit und Kontrast zum Hintergrund sicherstellen (hell, aber nicht blass/unlesbar). L1–L3 ohne Teamfarben.
+- Elternbereich pro Profil: Einstellung „Buchstabenteams farblich hervorheben“, standardmäßig aktiviert; deaktiviert keine farbliche Hervorhebung, Teamsteine bleiben beim Bauen trotzdem untrennbar. Bestehende Profile ohne gespeicherten Wert erhalten den Standard.
+- Vier bzw. fünf Sterne pro vollständiger Aufgabe, maximal 40 bzw. 50 Sterne pro Runde. Bestehende Statistiken und Fortschritte erhalten.
+
+### Abnahme bei späterer Implementierung
+- Die exakten Aufgabenquoten, eindeutigen Ziele, Präfixfreiheit aller L3-Optionen, Wortzerlegungen, vollständigen Wörter-/Emoji-Pool und Lösbarkeit der gemischten Zehnerrunden prüfen.
+- L2-Touchbedienung und L4/L5-Mehrbuchstabensteine auf kleinen Displays, Farbschalter in beiden Modi sowie Statistik und bestehende Profile prüfen. Version, Service Worker und README bei funktionalem Release synchron aktualisieren; danach diesen Abschnitt als implementiert kennzeichnen.
+
 ## Belohnungen und Elternbereich
 - Pro korrekter gelöster Aufgabe, Paar oder Ziel grundsätzlich Sterne entsprechend Levelnummer. Bereits verdiente Sterne auch bei Rundenabbruch erhalten.
 - Kumulativ: 100 Sterne entsprechen einem Diamanten, 1.000 einem Einhorn. Keine Umtauschabzüge; Diamanten/Einhörner werden aus Gesamtsternen berechnet.
