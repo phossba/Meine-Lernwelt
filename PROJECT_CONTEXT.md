@@ -25,6 +25,7 @@ Diese Datei beschreibt die dauerhaften Ziele, Entscheidungen und Arbeitsregeln. 
 - Zurück aus dem Spiel führt zur Levelauswahl, von dort zur Startseite. Vorleseknopf im Spiel bleibt gut erreichbar.
 - Tonschalter betrifft automatische Sprachansagen, nicht richtig/falsch-Feedback und nicht die manuelle Vorlesefunktion. Beim Einschalten nur kurzer Bestätigungston. Geräuschesafari spielt Zielgeräusche unabhängig von der Spracheinstellung automatisch ab.
 - Kurze freundliche positive und negative Feedbacktöne; Rundenabschluss mit Feuerwerk/Konfetti, Rücksicht auf reduzierte Bewegung. Bestehende Animationen nicht unnötig intensivieren.
+- Großes lateinisches I in allen Buchstabenaufgaben mit kurzen Querbalken oben und unten darstellen, um es vom kleinen l abzugrenzen (seit v1.23.3). Gilt für Buchstabendetektiv L1–5 einschließlich Wort-/Teamsteinen und Leseoptionen, Memory L5 und Luftballonjagd L3/L5 einschließlich Drag-Vorschau bzw. Zielanzeige. Nur die visuelle Darstellung ändern; Zeichenwert, Sprache, Auswertung und übrige Buchstaben bleiben unverändert. Ohne externe Schriftdatei, auch offline.
 - Symbole für Links/Rechts und Steuerpfeile als optisch gleich große SVGs. Mobile Layouts möglichst kompakt und ohne unnötiges Scrollen.
 
 ## Spiele und aktuelle Regeln
