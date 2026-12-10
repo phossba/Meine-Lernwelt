@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.23.4
+# Meine Lernwelt v1.23.5
+
+- Großes I wieder in normaler Schrift; stattdessen kleines l mit dezentem, abgerundetem Fuß nach rechts in allen relevanten Buchstabenanzeigen. Gilt auch für Wörter, Doppelbuchstaben und Ziehvorschau, unabhängig vom Team-Farbschalter. Rein visuelle Änderung; Spielstände und Regeln bleiben unverändert.
+
+## v1.23.4
 
 - Großes I optisch an die übrigen Buchstaben angeglichen: kräftigerer senkrechter Strich, kürzere und etwas dünnere Querbalken. Einheitlich in allen Buchstabenaufgaben, unveränderte Höhe und Grundlinie.
 
