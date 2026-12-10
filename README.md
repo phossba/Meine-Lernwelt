@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.23.0
+# Meine Lernwelt v1.23.1
+
+- Buchstabendetektiv: Ie/ie entfällt ausschließlich in L1/L2 als Ziel und Antwortalternative (elf verbleibende Teams; Aufgabenquoten unverändert). L4/L5 behandeln passende Doppelkonsonanten bb, dd, ff, ll, mm, nn, pp, ss, tt und zz als untrennbare Spielsteine und markieren sie beim Bauen und Lesen wie bisherige Teams. Fahrrad behält r+r an der Wortgrenze Fahr/Rad; ee in Schnee bleibt getrennt. Bestehender Farbschalter, 148 Wörter, Bau-/Lesequoten und alle Spielstände bleiben erhalten.
+
+## v1.23.0
 
 - Buchstabendetektiv: zwölf Buchstabenteams in allen fünf Levels integriert. L1: 7 Einzelbuchstaben/3 Teams; L2: 14/6 in 5 reinen Einzel-, 4 gemischten und 1 reinen Teamaufgabe; jeweils exakt fünf Aufgaben pro Groß-/Klein-Richtung. L3: 7 Einzelanfänge/3 Team-Anfänge, präfixfreie Antwortmöglichkeiten. L4–5: fünf Bauaufgaben (3 ohne/2 mit Teams) und fünf Leseaufgaben (2 leicht/2 mittel/1 anspruchsvoll), Teams als untrennbare Spielsteine, dezente profilweise abschaltbare blaue Markierung. Wortschatz: 148 Wörter (+ Qualle, Spinne, Pferd). Isoliertes Q entfällt nur im Buchstabendetektiv. Bestehende Daten und andere Spiele unverändert.
 
