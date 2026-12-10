@@ -150,7 +150,8 @@ footer span:first-child{visibility:hidden}
 .word-slot.team-tile{background:#dceeff;border-color:#accbe3}
 .reading-team{color:#326f9b}
 
-/* Uppercase Latin I: short horizontal bars, distinct from lowercase l.
-   The original I remains selectable and accessible; only its drawn glyph changes. */
-.schoolbook-i{display:inline-block;position:relative;width:.32em;height:.72em;vertical-align:baseline;line-height:1;text-align:center;color:inherit;background:linear-gradient(currentColor,currentColor) center top/100% .07em no-repeat,linear-gradient(currentColor,currentColor) center bottom/100% .07em no-repeat,linear-gradient(currentColor,currentColor) center center/.15em 100% no-repeat;-webkit-text-fill-color:transparent;white-space:nowrap;overflow:hidden}
-@media(forced-colors:active){.schoolbook-i{forced-color-adjust:none;color:CanvasText}}
+/* Lowercase Latin l: a subtle rounded foot, with normal uppercase I.
+   Preserve the actual l in the accessible text and inherit the surrounding color. */
+.schoolbook-l{display:inline-block;position:relative;width:.32em;height:.74em;vertical-align:baseline;line-height:1;text-align:center;white-space:nowrap;overflow:hidden;-webkit-text-fill-color:transparent}
+.schoolbook-l::after{content:"";position:absolute;inset:0 .025em 0 .025em;box-sizing:border-box;border-left:.135em solid currentColor;border-bottom:.105em solid currentColor;border-bottom-left-radius:.17em}
+@media(forced-colors:active){.schoolbook-l::after{forced-color-adjust:none;border-color:CanvasText}}
