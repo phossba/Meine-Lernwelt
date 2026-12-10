@@ -1,13 +1,13 @@
 'use strict';
-const APP_VERSION='1.23.4';
+const APP_VERSION='1.23.5';
 function showAppVersion(){let el=document.getElementById('app-version');if(!el){el=document.createElement('span');el.id='app-version';el.className='app-version';document.querySelector('header .homebrand').append(el)}el.textContent='v'+APP_VERSION;el.setAttribute('aria-label','Version '+APP_VERSION);const footer=document.querySelector('footer');if(footer){const old=footer.lastElementChild;if(old&&old.tagName==='SPAN')old.remove()}}
 
 const $=s=>document.querySelector(s), app=$('#app');
 const GAMES=[{id:'letters',icon:'Aa Bb',name:'Buchstabendetektiv',sub:'Buchstaben und erste Wörter',colors:['#e4e9ff','#cbd4f2','#3f518b']},{id:'count',icon:'123',name:'Zählmeister',sub:'Zahlen und Mengen',colors:['#ffebcc','#f1d5a5','#79521e']},{id:'math',icon:'+ −',name:'Rechenzwerge',sub:'Plus und Minus',colors:['#fce0e7','#edc4d2','#8a405b']},{id:'memory',icon:'🐻 ❓',name:'Memory',sub:'Paare finden',colors:['#dff0d8','#bfdcba','#356344']},{id:'search',icon:'🔎',name:'Suchdetektiv',sub:'Genau hinschauen',colors:['#eee2fa','#d9c6ed','#68428b']},{id:'balloon',icon:'🎈',name:'Luftballonjagd',sub:'Tippen und reagieren',colors:['#dceff8','#b9dbe9','#346779']}, {id:'robot',icon:'🤖',name:'Roboterweg',sub:'Wege planen und entdecken',colors:['#dcebea','#bdd7d3','#316663']},{id:'safari',icon:'👂',name:'Geräuschesafari',sub:'Hinhören und merken',colors:['#f9e6d6','#e9cbb4','#865437']}];
 const ICONS=['🌼','🦋','🦊','🐻','🐱','🐸','🐝','🐼','🦁','🐰','⭐','🌈'], STORAGE='meine-lernwelt-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-// Keep the real Latin I in the text; draw its schoolbook shape independently of installed fonts.
-const letterHTML=value=>esc(value).replace(/I/g,'<span class="schoolbook-i">I</span>');
+// Keep the real lowercase Latin l in the text; give it a gently curved foot.
+const letterHTML=value=>String(value).split('l').map(esc).join('<span class="schoolbook-l">l</span>');
 const cleanName=s=>typeof s==='string'?s.trim().slice(0,30):'';
 const defaultProfile=(name,icon)=>({name,icon,stars:0,stats:{},limit:0,days:{},showUnicorns:true,showMagicWay:true,highlightTeams:true,enabledGames:['letters']});
 const fresh=()=>({active:0,sound:true,voiceURI:"",profiles:[]});
