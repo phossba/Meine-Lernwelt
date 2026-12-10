@@ -1,4 +1,8 @@
-# Meine Lernwelt v1.23.1
+# Meine Lernwelt v1.23.2
+
+- Buchstabendetektiv: Äu/äu entfällt wie Ie/ie in L1/L2 als Ziel und Antwortalternative. Zehn verbleibende Buchstabenteams; Aufgabenquoten, L3–L5, Wortschatz und Spielstände unverändert.
+
+## v1.23.1
 
 - Buchstabendetektiv: Ie/ie entfällt ausschließlich in L1/L2 als Ziel und Antwortalternative (elf verbleibende Teams; Aufgabenquoten unverändert). L4/L5 behandeln passende Doppelkonsonanten bb, dd, ff, ll, mm, nn, pp, ss, tt und zz als untrennbare Spielsteine und markieren sie beim Bauen und Lesen wie bisherige Teams. Fahrrad behält r+r an der Wortgrenze Fahr/Rad; ee in Schnee bleibt getrennt. Bestehender Farbschalter, 148 Wörter, Bau-/Lesequoten und alle Spielstände bleiben erhalten.
 
