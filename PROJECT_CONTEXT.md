@@ -67,13 +67,24 @@ Verbindlich abgestimmter Wortschatz: 145 Wörter (46 bisherige, 99 neue). Falter
 - **Neu – Weitere Begriffe (7):** 🤖 Roboter, 👸 Prinzessin, 🏰 Burg, 💎 Diamant, ❤️ Herz, 🧚 Fee, ⛄ Schneemann.
 
 ### Pädagogische Auswahl und Spielregeln
-- L1/L2 unverändert: ausschließlich einzelne Buchstaben.
+- Bei der Wortschatzerweiterung v1.21.0 blieben L1/L2 unverändert; die nachfolgend dokumentierte Weiterentwicklung von L1/L2 ist separat geplant.
 - L3: erweiterter Wortpool; bisherige Ausschlüsse für St, Sp, Sch, Ch, Ei, Eu und Au beibehalten. 22 Anfangsbuchstaben: A, B, D, E, F, G, H, I, J, K, L, M, N, O, P, R, S, T, U, V, W, Z. C, Q, X, Y nicht erzwingen.
 - L4/L5 Wörterbauen: eigener pädagogisch gefilterter Pool kurzer, möglichst lautnaher Wörter (bisher maximal fünf Buchstaben, keine Umlaute oder ß). Besonders geeignet sind z. B. Dino, Lama, Igel, Nase, Jojo, Hase, Rose, Wal, Kanu, Ufo, Hut, Dose, Hose, Lampe, Panda, Bus, Zug und Salat. Doppelbuchstaben, Diphthonge, Dehnungs-h, Auslautverhärtung und schwierige Laut-Buchstaben-Zuordnungen bewusst berücksichtigen; nicht pauschal jedes kurze Wort aufnehmen.
 - L4/L5 Lesen: größerer Pool, nach leicht (Wal, Bus, Nase, Dino), mittel (Tomate, Delfin, Brezel) und anspruchsvoll (Regenbogen, Zahnbürste, Prinzessin) differenzieren. Implementiert: zwei leichte, zwei mittlere und eine anspruchsvolle Leseaufgabe je Runde, zufällig gemischt; Zuordnung über readingDifficulty in app.js. Wörterbauen: 85 Wörter (2–5 ASCII-Buchstaben, Ausschlüsse Fisch, Fuchs, Biene, Buch); einige orthografisch anspruchsvollere kurze Wörter bleiben bewusst enthalten. Lesen: alle 145 Wörter; ähnliche Bildbezeichnungen werden in readingAlternatives als konkurrierende Antworten ausgeschlossen. L4 nur Großbuchstaben, L5 Groß-/Kleinschreibung. Je fünf Lese- und Bauaufgaben pro Runde beibehalten.
 - Mehrdeutige Emojis (z. B. Ratte/Maus, Mütze/Kappe, Welle/Meer, Dose/Konserve, Arm/Muskel) berücksichtigen, besonders bei Leseaufgaben ohne vorgelesenes Zielwort. Die abgestimmte Liste nicht eigenmächtig kürzen.
 - Keine Wiederholungen innerhalb eines Zehner-Sets: L1/L2 unterschiedliche Zielbuchstaben; L3 zehn unterschiedliche Zielwörter, Ziel-Emojis und Anfangsbuchstaben; L4/L5 zehn unterschiedliche Zielwörter und Ziel-Emojis über Lesen und Wörterbauen hinweg. Einzelne Buchstaben innerhalb von Wörtern und Antwortalternativen dürfen sich wiederholen. Zwischen Runden sind Wiederholungen erlaubt.
 - Nicht gewählte neue Vorschläge: Qualle, Wurst, Hubschrauber, Tulpe, Blatt, Sofa, Stiefel, Besteck, Kamm, Flöte, Weihnachtsmann, CD, Yoga, Xylophon.
+
+## Geplante Weiterentwicklung: Buchstabendetektiv L1/L2 (10.12.2026, noch nicht implementiert)
+
+- L1 vereint die bisherigen L1/L2-Einzelaufgaben: pro Aufgabe ein Zielbuchstabe, Auswahl durch Antippen; zufälliger Wechsel zwischen Groß-zu-Klein und Klein-zu-Groß. Zehn Aufgaben mit zehn unterschiedlichen Zielbuchstaben, je ein Stern (maximal zehn pro Runde).
+- L2: zehn Zweieraufgaben mit jeweils zwei unterschiedlichen Buchstabenpaaren, insgesamt 20 Zuordnungen und 20 unterschiedliche Zielbuchstaben pro Runde. Groß-/Kleinschreibung zählt als derselbe Buchstabe. Pro Aufgabe zufällig Groß-zu-Klein oder Klein-zu-Groß; beide Zielbuchstaben haben dabei dieselbe Groß-/Kleinschreibung. Positionen der Auswahlbuchstaben zufällig mischen.
+- L2-Oberfläche: zwei Zielbuchstaben oben mit je einem Zuordnungsfeld, zwei passende Auswahlbuchstaben unten. Freie Reihenfolge der Zuordnung, kein vorgeschriebener erster Buchstabe.
+- Zwei gleichberechtigte Bedienweisen auf derselben Oberfläche, ohne Modusumschaltung: (1) oberen Zielbuchstaben antippen, danach unten den passenden Buchstaben antippen; (2) unteren Buchstaben per Drag-and-drop direkt zum passenden oberen Feld ziehen. Beide Bedienweisen dürfen innerhalb einer Aufgabe kombiniert werden. Große Touchflächen, Android/Chrome berücksichtigen; Pointer Events sind eine mögliche technische Umsetzung.
+- Richtige Zuordnungen bleiben sichtbar und bereits verwendete Auswahlbuchstaben sind nicht erneut zuordenbar. Falsche Zuordnung gibt freundliches Fehlerfeedback; falsch gezogene Buchstaben springen zurück. Loslassen außerhalb eines Zielfeldes zählt nicht als Fehler.
+- Erst nach beiden richtigen Zuordnungen ist die Aufgabe abgeschlossen: zwei Sterne pro vollständiger Zweieraufgabe, nicht pro Einzelzuordnung, maximal 20 Sterne pro Runde. Fortschrittsanzeige zählt die zehn Zweieraufgaben. Keine bereits verdienten Sterne abziehen.
+- L3–5 einschließlich Wortschatz, Differenzierung und Wiederholungsregeln unverändert lassen. Bestehende Profile, Sterne, Medaillen und Statistikdaten erhalten; Trefferstatistik bei Umsetzung auf einzelne tatsächlich versuchte Zuordnungen abstimmen.
+- Diese Planung ersetzt für die zukünftige Umsetzung die bisherigen L1/L2-Regeln; die Tabelle unter „Spiele und aktuelle Regeln“ beschreibt bis dahin weiterhin den implementierten Stand.
 
 ## Belohnungen und Elternbereich
 - Pro korrekter gelöster Aufgabe, Paar oder Ziel grundsätzlich Sterne entsprechend Levelnummer. Bereits verdiente Sterne auch bei Rundenabbruch erhalten.
